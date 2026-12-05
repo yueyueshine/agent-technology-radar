@@ -1,17 +1,15 @@
-# Agent Technology Radar — 周报 — 2026-12-04
+# Agent Technology Radar — 周报 — 2026-12-05
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 157 signal · 未归类 85 / 157（54.1%）
+窗口 336h · 输入 165 signal · 未归类 85 / 165（51.5%）
 
 ## 环的移动
 
-对比基线：2026-12-03T07:21:52.004Z
+对比基线：2026-12-04T14:51:14.152Z
 
-- model-capability：沉寂 → 已确立（动量 +0.27，源 10）
-- inference-and-cost：已确立 → 试用中（动量 +0.50，源 3）
-- product-and-business：已确立 → 试用中（动量 +0.67，源 4）
-- safety-and-governance：试用中 → 待观察（动量 +1.00，源 2）
+- context-and-memory：沉寂 → 待观察（动量 +1.00，源 1）
+- safety-and-governance：待观察 → 试用中（动量 +1.00，源 3）
 
 ## 扇区全貌
 
@@ -24,18 +22,19 @@
 覆盖广（10 个独立源）、动量温和为正（+0.27）—— 生态已收敛且仍在缓升。
 
 - **Release v0.72.0** — github:gemini-cli · https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0
+- **Good morning, Qwen4! What a week!** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/good-morning-qwen4.html
 - **Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI** — rss:latent-space · https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/
 - **SDK TypeScript Release v0.1.45** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45
 - **Welcome Qwen 4: Cutting-edge intelligence on-device** — rss:huggingface-blog · https://huggingface.co/blog/qwen4
-- **NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’** — rss:nvidia-blog · https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/
 - 还有 28 条
 
 #### eval-and-benchmark —— 评测与基准
 
-4 个独立源 · 4 个事件（近 2 / 远 2）· 动量 +0.00
+4 个独立源 · 5 个事件（近 3 / 远 2）· 动量 +0.20
 
-覆盖广（4 个独立源）、动量持平 —— 生态已收敛，处于稳定期。
+覆盖广（4 个独立源）、动量温和为正（+0.20）—— 生态已收敛且仍在缓升。
 
+- **Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt** — rss:latent-space · https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
 - **Voice Code Bench joins the Open ASR Leaderboard** — rss:huggingface-blog · https://huggingface.co/blog/voice-code-bench
 - **How Canva Competes in the AI Era: Models, Evals & MCP** — rss:latent-space · https://latent.space/p/canva/
 - **Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark** — rss:import-ai · https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/
@@ -67,16 +66,16 @@
 
 #### dev-tooling —— 开发者工具与实践
 
-7 个独立源 · 13 个事件（近 11 / 远 2）· 动量 +0.69
+8 个独立源 · 18 个事件（近 16 / 远 2）· 动量 +0.78
 
-覆盖达标（7 个独立源）且动量急升（+0.69）—— 共识形成前的活跃试验期。
+覆盖达标（8 个独立源）且动量急升（+0.78）—— 共识形成前的活跃试验期。
 
-- **0.174.0** — github:openai-codex · https://github.com/openai/codex/releases/tag/rust-v0.174.0
-- **GitHub Copilot server-to-server authentication is now generally available** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/
-- **Pull request Overview updates for comments and reviews** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/
-- **Copilot code review: Dependency vulnerability and license compliance scans** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/
-- **v2.1.336** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.336
-- 还有 8 条
+- **Copilot usage metrics API adds user pull request activity** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/
+- **langchain==1.5.3.dev1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1
+- **langchain-openai==1.8.7** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7
+- **langchain-core==1.9.1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1
+- **GitHub Copilot in VS Code, November 2026 releases** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/
+- 还有 13 条
 
 #### product-and-business —— 产品与商业
 
@@ -91,19 +90,28 @@
 - **OpenAI and AWS expand partnership at re:Invent** — rss:openai-news · https://openai.com/index/openai-aws-reinvent-2026
 - 还有 1 条
 
-### 待观察（assess）
-
 #### safety-and-governance —— 安全与治理
 
-2 个独立源 · 5 个事件（近 5 / 远 0）· 动量 +1.00
+3 个独立源 · 6 个事件（近 6 / 远 0）· 动量 +1.00
 
-有升势（+1.00）但独立源偏少（仅 2 个）—— 只够放进观察位。
+覆盖达标（3 个独立源）且动量急升（+1.00）—— 共识形成前的活跃试验期。
 
+- **Billing contact email verification is now available** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/
 - **Intuit and OpenAI build NightFalcon to secure complex workflows** — rss:openai-news · https://openai.com/business/customer-stories/intuit
 - **How we measure alignment** — rss:openai-news · https://openai.com/index/how-we-measure-alignment
 - **[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?** — rss:latent-space · https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/
 - **Smart Biz iT builds a cyber coach for small businesses with dots** — rss:openai-news · https://openai.com/business/customer-stories/smart-biz-it-dots
-- **People must remain in control of the future** — rss:openai-news · https://openai.com/index/people-must-remain-in-control-of-the-future
+- 还有 1 条
+
+### 待观察（assess）
+
+#### context-and-memory —— 上下文与记忆
+
+1 个独立源 · 1 个事件（近 1 / 远 0）· 动量 +1.00
+
+有升势（+1.00）但独立源偏少（仅 1 个）—— 只够放进观察位。
+
+- **v2.7.0** — github:mcp-servers · https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0
 
 ### 沉寂（hold）
 
@@ -115,19 +123,12 @@
 
 - **Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems** — rss:huggingface-blog · https://huggingface.co/blog/training-swarms
 
-#### context-and-memory —— 上下文与记忆
-
-0 个独立源 · 0 个事件（近 0 / 远 0）· 动量 n/a
-
-窗口内无任何活动。
-
-
 ## 健康指标
 
-未归类 85 / 157（54.1%）
+未归类 85 / 165（51.5%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-04T14:51:14.000Z · src 2026-12-04T14:51:14.152Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-05T15:38:19.000Z · src 2026-12-05T15:38:19.501Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*
