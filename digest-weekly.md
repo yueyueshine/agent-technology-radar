@@ -1,15 +1,14 @@
-# Agent Technology Radar — 周报 — 2026-12-05
+# Agent Technology Radar — 周报 — 2026-12-06
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 165 signal · 未归类 85 / 165（51.5%）
+窗口 336h · 输入 165 signal · 未归类 88 / 165（53.3%）
 
 ## 环的移动
 
-对比基线：2026-12-04T14:51:14.152Z
+对比基线：2026-12-05T15:38:19.501Z
 
-- context-and-memory：沉寂 → 待观察（动量 +1.00，源 1）
-- safety-and-governance：待观察 → 试用中（动量 +1.00，源 3）
+- eval-and-benchmark：已确立 → 试用中（动量 +0.50，源 3）
 
 ## 扇区全貌
 
@@ -17,28 +16,16 @@
 
 #### model-capability —— 模型能力与发布
 
-10 个独立源 · 33 个事件（近 21 / 远 12）· 动量 +0.27
+10 个独立源 · 30 个事件（近 20 / 远 10）· 动量 +0.33
 
-覆盖广（10 个独立源）、动量温和为正（+0.27）—— 生态已收敛且仍在缓升。
+覆盖广（10 个独立源）、动量温和为正（+0.33）—— 生态已收敛且仍在缓升。
 
 - **Release v0.72.0** — github:gemini-cli · https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0
 - **Good morning, Qwen4! What a week!** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/good-morning-qwen4.html
 - **Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI** — rss:latent-space · https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/
 - **SDK TypeScript Release v0.1.45** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45
 - **Welcome Qwen 4: Cutting-edge intelligence on-device** — rss:huggingface-blog · https://huggingface.co/blog/qwen4
-- 还有 28 条
-
-#### eval-and-benchmark —— 评测与基准
-
-4 个独立源 · 5 个事件（近 3 / 远 2）· 动量 +0.20
-
-覆盖广（4 个独立源）、动量温和为正（+0.20）—— 生态已收敛且仍在缓升。
-
-- **Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt** — rss:latent-space · https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
-- **Voice Code Bench joins the Open ASR Leaderboard** — rss:huggingface-blog · https://huggingface.co/blog/voice-code-bench
-- **How Canva Competes in the AI Era: Models, Evals & MCP** — rss:latent-space · https://latent.space/p/canva/
-- **Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark** — rss:import-ai · https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/
-- **Lessons from 12 Evals: Where They Break and What to Measure Instead** — rss:eugene-yan · https://eugeneyan.com/writing/public-evals
+- 还有 25 条
 
 ### 试用中（trial）
 
@@ -70,11 +57,11 @@
 
 覆盖达标（8 个独立源）且动量急升（+0.78）—— 共识形成前的活跃试验期。
 
+- **SDK TypeScript Release v0.1.46** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46
 - **Copilot usage metrics API adds user pull request activity** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/
 - **langchain==1.5.3.dev1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1
 - **langchain-openai==1.8.7** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7
 - **langchain-core==1.9.1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1
-- **GitHub Copilot in VS Code, November 2026 releases** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/
 - 还有 13 条
 
 #### product-and-business —— 产品与商业
@@ -103,6 +90,17 @@
 - **Smart Biz iT builds a cyber coach for small businesses with dots** — rss:openai-news · https://openai.com/business/customer-stories/smart-biz-it-dots
 - 还有 1 条
 
+#### eval-and-benchmark —— 评测与基准
+
+3 个独立源 · 4 个事件（近 3 / 远 1）· 动量 +0.50
+
+覆盖达标（3 个独立源）且动量急升（+0.50）—— 共识形成前的活跃试验期。
+
+- **Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt** — rss:latent-space · https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
+- **Voice Code Bench joins the Open ASR Leaderboard** — rss:huggingface-blog · https://huggingface.co/blog/voice-code-bench
+- **How Canva Competes in the AI Era: Models, Evals & MCP** — rss:latent-space · https://latent.space/p/canva/
+- **Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark** — rss:import-ai · https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/
+
 ### 待观察（assess）
 
 #### context-and-memory —— 上下文与记忆
@@ -125,10 +123,10 @@
 
 ## 健康指标
 
-未归类 85 / 165（51.5%）
+未归类 88 / 165（53.3%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-05T15:38:19.000Z · src 2026-12-05T15:38:19.501Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-06T15:40:03.000Z · src 2026-12-06T15:40:03.581Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*
