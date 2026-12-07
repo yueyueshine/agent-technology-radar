@@ -1,14 +1,15 @@
-# Agent Technology Radar — 周报 — 2026-12-06
+# Agent Technology Radar — 周报 — 2026-12-07
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 165 signal · 未归类 88 / 165（53.3%）
+窗口 336h · 输入 163 signal · 未归类 89 / 163（54.6%）
 
 ## 环的移动
 
-对比基线：2026-12-05T15:38:19.501Z
+对比基线：2026-12-06T15:40:03.581Z
 
-- eval-and-benchmark：已确立 → 试用中（动量 +0.50，源 3）
+- tool-and-protocol：试用中 → 已确立（动量 +0.33，源 3）
+- safety-and-governance：试用中 → 已确立（动量 +0.33，源 3）
 
 ## 扇区全貌
 
@@ -16,72 +17,32 @@
 
 #### model-capability —— 模型能力与发布
 
-10 个独立源 · 30 个事件（近 20 / 远 10）· 动量 +0.33
+10 个独立源 · 26 个事件（近 18 / 远 8）· 动量 +0.38
 
-覆盖广（10 个独立源）、动量温和为正（+0.33）—— 生态已收敛且仍在缓升。
+覆盖广（10 个独立源）、动量温和为正（+0.38）—— 生态已收敛且仍在缓升。
 
-- **Release v0.72.0** — github:gemini-cli · https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0
+- **Release v0.29.6** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6
+- **Qwen Code Desktop v0.29.6** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.6
 - **Good morning, Qwen4! What a week!** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/good-morning-qwen4.html
 - **Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI** — rss:latent-space · https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/
-- **SDK TypeScript Release v0.1.45** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45
 - **Welcome Qwen 4: Cutting-edge intelligence on-device** — rss:huggingface-blog · https://huggingface.co/blog/qwen4
-- 还有 25 条
-
-### 试用中（trial）
+- 还有 21 条
 
 #### tool-and-protocol —— 工具与协议
 
-4 个独立源 · 4 个事件（近 3 / 远 1）· 动量 +0.50
+3 个独立源 · 3 个事件（近 2 / 远 1）· 动量 +0.33
 
-覆盖达标（4 个独立源）且动量急升（+0.50）—— 共识形成前的活跃试验期。
+覆盖广（3 个独立源）、动量温和为正（+0.33）—— 生态已收敛且仍在缓升。
 
 - **CodeQL 2.27.5/6 improves precision and updates bundled JDK** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/
-- **langchain-openai==1.8.6** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6
 - **v2.1.335** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.335
 - **datasette-mcp 0.4** — rss:simon-willison · https://simonwillison.net/2026/Nov/27/datasette-mcp/
 
-#### inference-and-cost —— 推理与成本
-
-3 个独立源 · 4 个事件（近 3 / 远 1）· 动量 +0.50
-
-覆盖达标（3 个独立源）且动量急升（+0.50）—— 共识形成前的活跃试验期。
-
-- **FastFrames: Video Generation at Interactive Latency** — rss:apple-ml · https://machinelearning.apple.com/research/fastframes-video-generation
-- **NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources** — rss:nvidia-blog · https://blogs.nvidia.com/blog/genesis-mission-fusion-research/
-- **NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction** — rss:nvidia-blog · https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/
-- **Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000** — rss:huggingface-blog · https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
-
-#### dev-tooling —— 开发者工具与实践
-
-8 个独立源 · 18 个事件（近 16 / 远 2）· 动量 +0.78
-
-覆盖达标（8 个独立源）且动量急升（+0.78）—— 共识形成前的活跃试验期。
-
-- **SDK TypeScript Release v0.1.46** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46
-- **Copilot usage metrics API adds user pull request activity** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/
-- **langchain==1.5.3.dev1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1
-- **langchain-openai==1.8.7** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7
-- **langchain-core==1.9.1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1
-- 还有 13 条
-
-#### product-and-business —— 产品与商业
-
-4 个独立源 · 6 个事件（近 5 / 远 1）· 动量 +0.67
-
-覆盖达标（4 个独立源）且动量急升（+0.67）—— 共识形成前的活跃试验期。
-
-- **[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!** — rss:latent-space · https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
-- **Amazon Ergo 1.1T Architecture Notes** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html
-- **OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots** — rss:openai-news · https://openai.com/index/expanding-our-salesforce-partnership
-- **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI** — rss:nvidia-blog · https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/
-- **OpenAI and AWS expand partnership at re:Invent** — rss:openai-news · https://openai.com/index/openai-aws-reinvent-2026
-- 还有 1 条
-
 #### safety-and-governance —— 安全与治理
 
-3 个独立源 · 6 个事件（近 6 / 远 0）· 动量 +1.00
+3 个独立源 · 6 个事件（近 4 / 远 2）· 动量 +0.33
 
-覆盖达标（3 个独立源）且动量急升（+1.00）—— 共识形成前的活跃试验期。
+覆盖广（3 个独立源）、动量温和为正（+0.33）—— 生态已收敛且仍在缓升。
 
 - **Billing contact email verification is now available** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/
 - **Intuit and OpenAI build NightFalcon to secure complex workflows** — rss:openai-news · https://openai.com/business/customer-stories/intuit
@@ -90,16 +51,56 @@
 - **Smart Biz iT builds a cyber coach for small businesses with dots** — rss:openai-news · https://openai.com/business/customer-stories/smart-biz-it-dots
 - 还有 1 条
 
+### 试用中（trial）
+
+#### inference-and-cost —— 推理与成本
+
+4 个独立源 · 6 个事件（近 5 / 远 1）· 动量 +0.67
+
+覆盖达标（4 个独立源）且动量急升（+0.67）—— 共识形成前的活跃试验期。
+
+- **Rubrics as Privileged Information for Open-Ended Generation** — rss:apple-ml · https://machinelearning.apple.com/research/rubrics-privileged-information
+- **NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026** — rss:latent-space · https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/
+- **FastFrames: Video Generation at Interactive Latency** — rss:apple-ml · https://machinelearning.apple.com/research/fastframes-video-generation
+- **NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources** — rss:nvidia-blog · https://blogs.nvidia.com/blog/genesis-mission-fusion-research/
+- **NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction** — rss:nvidia-blog · https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/
+- 还有 1 条
+
+#### dev-tooling —— 开发者工具与实践
+
+8 个独立源 · 19 个事件（近 17 / 远 2）· 动量 +0.79
+
+覆盖达标（8 个独立源）且动量急升（+0.79）—— 共识形成前的活跃试验期。
+
+- **SDK TypeScript Release v0.1.47** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47
+- **SDK TypeScript Release v0.1.46** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46
+- **Copilot usage metrics API adds user pull request activity** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/
+- **langchain==1.5.3.dev1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1
+- **langchain-openai==1.8.7** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7
+- 还有 14 条
+
+#### product-and-business —— 产品与商业
+
+4 个独立源 · 5 个事件（近 5 / 远 0）· 动量 +1.00
+
+覆盖达标（4 个独立源）且动量急升（+1.00）—— 共识形成前的活跃试验期。
+
+- **[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!** — rss:latent-space · https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
+- **Amazon Ergo 1.1T Architecture Notes** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html
+- **OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots** — rss:openai-news · https://openai.com/index/expanding-our-salesforce-partnership
+- **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI** — rss:nvidia-blog · https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/
+- **OpenAI and AWS expand partnership at re:Invent** — rss:openai-news · https://openai.com/index/openai-aws-reinvent-2026
+
 #### eval-and-benchmark —— 评测与基准
 
 3 个独立源 · 4 个事件（近 3 / 远 1）· 动量 +0.50
 
 覆盖达标（3 个独立源）且动量急升（+0.50）—— 共识形成前的活跃试验期。
 
+- **Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI** — rss:import-ai · https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/
 - **Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt** — rss:latent-space · https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
 - **Voice Code Bench joins the Open ASR Leaderboard** — rss:huggingface-blog · https://huggingface.co/blog/voice-code-bench
 - **How Canva Competes in the AI Era: Models, Evals & MCP** — rss:latent-space · https://latent.space/p/canva/
-- **Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark** — rss:import-ai · https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/
 
 ### 待观察（assess）
 
@@ -123,10 +124,10 @@
 
 ## 健康指标
 
-未归类 88 / 165（53.3%）
+未归类 89 / 163（54.6%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-06T15:40:03.000Z · src 2026-12-06T15:40:03.581Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-07T19:34:58.000Z · src 2026-12-07T19:34:58.191Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*
