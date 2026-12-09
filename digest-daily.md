@@ -1,64 +1,86 @@
-# Agent Technology Radar — 日报 — 2026-12-08
+# Agent Technology Radar — 日报 — 2026-12-09
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 142 signal · 未归类 85 / 142（59.9%）
+窗口 336h · 输入 171 signal · 未归类 99 / 171（57.9%）
 
-## 今日新增 6 条信号
+## 今日新增 18 条信号
 
 ### 已确立（adopt）
 
 #### model-capability —— 模型能力与发布
 
-- **See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.** — rss:google-ai · https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
-- **A web app for running live transcription through Cohere Transcribe 2** — rss:simon-willison · https://simonwillison.net/2026/Dec/7/transcribe-2/
-
-#### product-and-business —— 产品与商业
-
-- **RSI's human factors** — rss:interconnects · https://www.interconnects.ai/p/rsis-human-factors
+- **v2.16.1** — github:google-adk-python · https://github.com/google/adk-python/releases/tag/v2.16.1
+- **Release v0.29.8** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8
+- **Release v0.73.0** — github:gemini-cli · https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0
+- **Release v0.29.7** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7
+- **Perplexity builds and secures AI search with Codex and Daybreak** — rss:openai-news · https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 
 #### safety-and-governance —— 安全与治理
 
-- **Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA** — rss:nvidia-blog · https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/
+- **We’re co-designing an AI research assistant for policymakers.** — rss:google-ai · https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
+- **Dependabot alerts now pause on inactive repositories** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/
+- **Quoting Anthropic** — rss:simon-willison · https://simonwillison.net/2026/Dec/8/anthropic/
 
 ### 试用中（trial）
 
 #### dev-tooling —— 开发者工具与实践
 
-- **Millennium expands access to OpenAI models and expertise** — rss:openai-news · https://openai.com/index/millennium-expands-openai-access
-- **The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)** — rss:simon-willison · https://simonwillison.net/2026/Dec/7/llm/
+- **SDK TypeScript Release v0.1.49** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49
+- **0.175.0** — github:openai-codex · https://github.com/openai/codex/releases/tag/rust-v0.175.0
+- **Secret scanning for GitHub Actions workflow logs is generally available** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/
+- **Scaling a coordinated response to critical vulnerabilities** — rss:openai-news · https://openai.com/index/vulnerability-response-with-ai
+- **SDK TypeScript Release v0.1.48** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.48
+- 还有 1 条
 
-## 未归类（11）—— 未归入扇区，非主题
+### 待观察（assess）
 
-- **Create and edit images in Search with Nano Banana 3, our best image model yet.** — rss:google-ai · https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
-- **⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify** — rss:latent-space · https://latent.space/p/apify/
-- **How Web Time Travel Helps Post-Train Models in Forecasting** — rss:latent-space · https://latent.space/p/time-travel/
-- **Nano Banana 3 brings precise creative control to your images** — rss:google-deepmind · https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
-- **[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report** — rss:latent-space · https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
-- 还有 6 条
+#### agent-framework —— Agent 框架与编排
+
+- **langchain==1.5.3** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3
+
+#### context-and-memory —— 上下文与记忆
+
+- **Can Your Agent's Memory Find the Answer? Introducing recall-eval** — rss:huggingface-blog · https://huggingface.co/blog/recall-eval
+- **SPECTER3: Embeddings for scientific search and patent retrieval** — rss:huggingface-blog · https://huggingface.co/blog/allenai/specter3
+
+### 沉寂（hold）
+
+#### product-and-business —— 产品与商业
+
+- **[AINews] Nano Banana 3: Editability is All You Need** — rss:latent-space · https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/
+
+## 未归类（20）—— 未归入扇区，非主题
+
+- **v2.1.341** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.341
+- **langchain-core==1.9.3** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3
+- **What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)** — rss:huggingface-blog · https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+- **OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm** — rss:openai-news · https://openai.com/index/violence-interventions-in-chatgpt
+- **Is It Still Worthwhile to Learn How to Code Even Though the Agent Can/Will Write It?** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/learning-to-code-with-agents.html
+- 还有 15 条
 
 ## 当前雷达
 
 | 扇区 | 环 | 源 | 事件（近/远） | 动量 |
 | --- | --- | --- | --- | --- |
-| model-capability | 已确立 | 7 | 15 / 6 | +0.43 |
-| agent-framework | 沉寂 | 1 | 0 / 1 | -1.00 |
-| tool-and-protocol | 待观察 | 1 | 1 / 0 | +1.00 |
-| context-and-memory | 沉寂 | 0 | 0 / 0 | n/a |
-| inference-and-cost | 已确立 | 4 | 3 / 2 | +0.20 |
-| dev-tooling | 试用中 | 4 | 11 / 1 | +0.83 |
-| product-and-business | 已确立 | 5 | 4 / 2 | +0.33 |
-| safety-and-governance | 已确立 | 4 | 5 / 2 | +0.43 |
-| eval-and-benchmark | 试用中 | 3 | 3 / 1 | +0.50 |
+| model-capability | 已确立 | 10 | 16 / 8 | +0.33 |
+| agent-framework | 待观察 | 2 | 1 / 1 | +0.00 |
+| tool-and-protocol | 沉寂 | 0 | 0 / 0 | n/a |
+| context-and-memory | 待观察 | 2 | 3 / 0 | +1.00 |
+| inference-and-cost | 试用中 | 3 | 3 / 1 | +0.50 |
+| dev-tooling | 试用中 | 7 | 13 / 1 | +0.86 |
+| product-and-business | 沉寂 | 5 | 3 / 4 | -0.14 |
+| safety-and-governance | 已确立 | 6 | 7 / 3 | +0.40 |
+| eval-and-benchmark | 已确立 | 3 | 2 / 2 | +0.00 |
 
 > 动量 = 窗口后半段 vs 前半段的事件数对比，未含时间衰减。
 
 ## 健康指标
 
-未归类 85 / 142（59.9%）
+未归类 99 / 171（57.9%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-08T18:27:28.000Z · src 2026-12-08T18:27:28.621Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-09T20:59:09.000Z · src 2026-12-09T20:59:09.064Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*
