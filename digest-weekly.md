@@ -1,17 +1,15 @@
-# Agent Technology Radar — 周报 — 2026-12-10
+# Agent Technology Radar — 周报 — 2026-12-11
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 186 signal · 未归类 103 / 186（55.4%）
+窗口 336h · 输入 197 signal · 未归类 104 / 197（52.8%）
 
 ## 环的移动
 
-对比基线：2026-12-09T20:59:09.064Z
+对比基线：2026-12-10T22:44:27.366Z
 
-- context-and-memory：待观察 → 试用中（动量 +1.00，源 3）
-- inference-and-cost：试用中 → 已确立（动量 +0.33，源 4）
-- product-and-business：沉寂 → 已确立（动量 +0.00，源 6）
-- eval-and-benchmark：已确立 → 试用中（动量 +0.50，源 4）
+- product-and-business：已确立 → 沉寂（动量 -0.25，源 6）
+- eval-and-benchmark：试用中 → 已确立（动量 +0.00，源 4）
 
 ## 扇区全貌
 
@@ -19,16 +17,16 @@
 
 #### model-capability —— 模型能力与发布
 
-10 个独立源 · 29 个事件（近 18 / 远 11）· 动量 +0.24
+11 个独立源 · 32 个事件（近 16 / 远 16）· 动量 +0.00
 
-覆盖广（10 个独立源）、动量温和为正（+0.24）—— 生态已收敛且仍在缓升。
+覆盖广（11 个独立源）、动量持平 —— 生态已收敛，处于稳定期。
 
 - **Release v0.29.8** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8
+- **0.177.3** — github:openai-codex · https://github.com/openai/codex/releases/tag/rust-v0.177.3
+- **Anthropic’s Model 7 in context: Reasoning without a chain of thought, GPT-6 Astra, and the looped transformer hypothesis** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html
+- **How Mozilla used GPT-6 Cyber to find 146 Firefox bugs** — rss:openai-news · https://openai.com/business/customer-stories/mozilla-firefox-security
 - **Qwen Code Desktop v0.29.9** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9
-- **Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double** — rss:latent-space · https://latent.space/p/decision-models-security/
-- **Reconstructing molecular structures with AI** — rss:openai-news · https://openai.com/index/reconstructing-molecular-structures-with-ai
-- **[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews** — rss:latent-space · https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/
-- 还有 24 条
+- 还有 27 条
 
 #### inference-and-cost —— 推理与成本
 
@@ -43,19 +41,6 @@
 - **FastFrames: Video Generation at Interactive Latency** — rss:apple-ml · https://machinelearning.apple.com/research/fastframes-video-generation
 - 还有 1 条
 
-#### product-and-business —— 产品与商业
-
-6 个独立源 · 8 个事件（近 4 / 远 4）· 动量 +0.00
-
-覆盖广（6 个独立源）、动量持平 —— 生态已收敛，处于稳定期。
-
-- **Issue artifacts are now generally available** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/
-- **[AINews] Nano Banana 3: Editability is All You Need** — rss:latent-space · https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/
-- **RSI's human factors** — rss:interconnects · https://www.interconnects.ai/p/rsis-human-factors
-- **[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!** — rss:latent-space · https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
-- **Amazon Ergo 1.1T Architecture Notes** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html
-- 还有 3 条
-
 #### safety-and-governance —— 安全与治理
 
 6 个独立源 · 10 个事件（近 5 / 远 5）· 动量 +0.00
@@ -69,53 +54,57 @@
 - **Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA** — rss:nvidia-blog · https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/
 - 还有 5 条
 
-### 试用中（trial）
-
-#### context-and-memory —— 上下文与记忆
-
-3 个独立源 · 3 个事件（近 3 / 远 0）· 动量 +1.00
-
-覆盖达标（3 个独立源）且动量急升（+1.00）—— 共识形成前的活跃试验期。
-
-- **AI Agents Need Persistent Awareness, Not Just External Memory** — rss:apple-ml · https://machinelearning.apple.com/research/persistent-awareness-external-memory
-- **Can Your Agent's Memory Find the Answer? Introducing recall-eval** — rss:huggingface-blog · https://huggingface.co/blog/recall-eval
-- **v2.7.0** — github:mcp-servers · https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0
-
-#### dev-tooling —— 开发者工具与实践
-
-7 个独立源 · 17 个事件（近 16 / 远 1）· 动量 +0.88
-
-覆盖达标（7 个独立源）且动量急升（+0.88）—— 共识形成前的活跃试验期。
-
-- **v2.1.345** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.345
-- **Issue statuses and repository boards preview improvements** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/
-- **Programmatic tool calling in GitHub Copilot** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
-- **SDK TypeScript Release v0.1.50** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.50
-- **GitHub Desktop 4.0: Copilot-assisted and per-account commits** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/
-- 还有 12 条
-
 #### eval-and-benchmark —— 评测与基准
 
-4 个独立源 · 4 个事件（近 3 / 远 1）· 动量 +0.50
+4 个独立源 · 4 个事件（近 2 / 远 2）· 动量 +0.00
 
-覆盖达标（4 个独立源）且动量急升（+0.50）—— 共识形成前的活跃试验期。
+覆盖广（4 个独立源）、动量持平 —— 生态已收敛，处于稳定期。
 
 - **ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context** — rss:apple-ml · https://machinelearning.apple.com/research/astra-bench
 - **Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI** — rss:import-ai · https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/
 - **Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt** — rss:latent-space · https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
 - **Voice Code Bench joins the Open ASR Leaderboard** — rss:huggingface-blog · https://huggingface.co/blog/voice-code-bench
 
+### 试用中（trial）
+
+#### context-and-memory —— 上下文与记忆
+
+3 个独立源 · 4 个事件（近 4 / 远 0）· 动量 +1.00
+
+覆盖达标（3 个独立源）且动量急升（+1.00）—— 共识形成前的活跃试验期。
+
+- **v2.8.0** — github:mcp-servers · https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0
+- **AI Agents Need Persistent Awareness, Not Just External Memory** — rss:apple-ml · https://machinelearning.apple.com/research/persistent-awareness-external-memory
+- **Can Your Agent's Memory Find the Answer? Introducing recall-eval** — rss:huggingface-blog · https://huggingface.co/blog/recall-eval
+- **v2.7.0** — github:mcp-servers · https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0
+
+#### dev-tooling —— 开发者工具与实践
+
+7 个独立源 · 20 个事件（近 18 / 远 2）· 动量 +0.80
+
+覆盖达标（7 个独立源）且动量急升（+0.80）—— 共识形成前的活跃试验期。
+
+- **0.177.1** — github:openai-codex · https://github.com/openai/codex/releases/tag/rust-v0.177.1
+- **0.176.1** — github:openai-codex · https://github.com/openai/codex/releases/tag/rust-v0.176.1
+- **sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)** — rss:simon-willison · https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
+- **v2.1.345** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.345
+- **Issue statuses and repository boards preview improvements** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/
+- 还有 15 条
+
 ### 待观察（assess）
 
 #### agent-framework —— Agent 框架与编排
 
-1 个独立源 · 3 个事件（近 3 / 远 0）· 动量 +1.00
+2 个独立源 · 6 个事件（近 6 / 远 0）· 动量 +1.00
 
-有升势（+1.00）但独立源偏少（仅 1 个）—— 只够放进观察位。
+有升势（+1.00）但独立源偏少（仅 2 个）—— 只够放进观察位。
 
+- **langchain-fireworks==1.8.1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1
+- **langchain-anthropic==1.9.1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1
+- **langchain-mistralai==1.2.1** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1
+- **Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?** — rss:huggingface-blog · https://huggingface.co/blog/training-swarms-part-2
 - **langchain==1.6.0** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0
-- **langchain-core==1.9.4** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4
-- **langchain==1.5.3** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3
+- 还有 1 条
 
 ### 沉寂（hold）
 
@@ -126,12 +115,25 @@
 窗口内无任何活动。
 
 
+#### product-and-business —— 产品与商业
+
+6 个独立源 · 8 个事件（近 3 / 远 5）· 动量 -0.25
+
+动量转负（-0.25，6 个源）—— 注意力在退。
+
+- **Issue artifacts are now generally available** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/
+- **[AINews] Nano Banana 3: Editability is All You Need** — rss:latent-space · https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/
+- **RSI's human factors** — rss:interconnects · https://www.interconnects.ai/p/rsis-human-factors
+- **[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!** — rss:latent-space · https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
+- **Amazon Ergo 1.1T Architecture Notes** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html
+- 还有 3 条
+
 ## 健康指标
 
-未归类 103 / 186（55.4%）
+未归类 104 / 197（52.8%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-10T22:44:27.000Z · src 2026-12-10T22:44:27.366Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-11T23:31:50.000Z · src 2026-12-11T23:31:50.831Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*
