@@ -1,14 +1,14 @@
-# Agent Technology Radar — 周报 — 2026-12-12
+# Agent Technology Radar — 周报 — 2026-12-13
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 197 signal · 未归类 102 / 197（51.8%）
+窗口 336h · 输入 198 signal · 未归类 102 / 198（51.5%）
 
 ## 环的移动
 
-对比基线：2026-12-11T23:31:50.831Z
+对比基线：2026-12-12T22:11:50.897Z
 
-- safety-and-governance：已确立 → 沉寂（动量 -0.11，源 5）
+本周无环变动。
 
 ## 扇区全貌
 
@@ -16,22 +16,22 @@
 
 #### model-capability —— 模型能力与发布
 
-12 个独立源 · 34 个事件（近 19 / 远 15）· 动量 +0.12
+12 个独立源 · 35 个事件（近 20 / 远 15）· 动量 +0.14
 
-覆盖广（12 个独立源）、动量温和为正（+0.12）—— 生态已收敛且仍在缓升。
+覆盖广（12 个独立源）、动量温和为正（+0.14）—— 生态已收敛且仍在缓升。
 
 - **Release v0.29.10** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10
 - **Introducing GPT‑6.3 Astra** — rss:openai-news · https://openai.com/index/introducing-gpt-6-3-astra
-- **Qwen Code Desktop v0.29.10** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10
+- **Qwen Code Desktop v0.30.0** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.0
+- **Where Does Europe Fit Into the Open-Weight LLM Timeline?** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html
 - **[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode** — rss:latent-space · https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/
-- **langchain-openai==1.8.9** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9
-- 还有 29 条
+- 还有 30 条
 
 #### inference-and-cost —— 推理与成本
 
-4 个独立源 · 6 个事件（近 4 / 远 2）· 动量 +0.33
+4 个独立源 · 6 个事件（近 3 / 远 3）· 动量 +0.00
 
-覆盖广（4 个独立源）、动量温和为正（+0.33）—— 生态已收敛且仍在缓升。
+覆盖广（4 个独立源）、动量持平 —— 生态已收敛，处于稳定期。
 
 - **QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU** — rss:huggingface-blog · https://huggingface.co/blog/qvac/transcribepsy2
 - **Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks** — rss:apple-ml · https://machinelearning.apple.com/research/knack-sample-efficient-learning
@@ -69,11 +69,11 @@
 
 覆盖达标（7 个独立源）且动量急升（+0.82）—— 共识形成前的活跃试验期。
 
+- **SDK TypeScript Release v0.1.52** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.52
 - **0.177.4** — github:openai-codex · https://github.com/openai/codex/releases/tag/rust-v0.177.4
 - **Decision models in GitHub Copilot** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/
 - **SDK TypeScript Release v0.1.51** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.51
 - **GPT-6.3 Astra in GitHub Copilot** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
-- **Improvements to GitHub Copilot usage reporting** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/
 - 还有 17 条
 
 ### 待观察（assess）
@@ -127,10 +127,10 @@
 
 ## 健康指标
 
-未归类 102 / 197（51.8%）
+未归类 102 / 198（51.5%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-12T22:11:50.000Z · src 2026-12-12T22:11:50.897Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-13T21:37:18.000Z · src 2026-12-13T21:37:18.365Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*

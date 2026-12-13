@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T22:11:50.897Z",
+  "generatedAt": "2026-12-13T21:37:18.365Z",
   "radarVersion": "v1",
   "taxonomyVersion": "v1",
-  "sourceGeneratedAt": "2026-12-12T22:11:50.835Z",
+  "sourceGeneratedAt": "2026-12-13T21:37:18.286Z",
   "windowHours": 336,
-  "inputSignalCount": 197,
-  "measuredSpanHours": 310.1974713888889,
+  "inputSignalCount": 198,
+  "measuredSpanHours": 333.62176805555555,
   "ringRule": {
     "momentumMidpointHours": 168,
     "narrowBreadth": 3,
@@ -15,17 +15,19 @@
     {
       "topic": "model-capability",
       "ring": "adopt",
-      "weight": 22.738275413378098,
-      "signalCount": 38,
-      "clusterCount": 34,
+      "weight": 22.047559143185513,
+      "signalCount": 39,
+      "clusterCount": 35,
       "breadth": 12,
-      "recentClusters": 19,
+      "recentClusters": 20,
       "priorClusters": 15,
-      "momentum": 0.11764705882352941,
-      "ringReason": "momentum +0.118 >= 0; breadth 12 >= 3; momentum +0.118 < 0.5 -> adopt",
+      "momentum": 0.14285714285714285,
+      "ringReason": "momentum +0.143 >= 0; breadth 12 >= 3; momentum +0.143 < 0.5 -> adopt",
       "signalIds": [
+        "02541f2ca826ab29eb3ce8d9619c4948",
         "04660fb61b4ab31293484d137e95147e",
         "046755b06d219492969636c1c41e992d",
+        "04a169e637108af9ec679a22afc9f060",
         "04fbb74cf03aa882b0e1439ae99c8d9d",
         "1f4e58095f913588e58e9c58e352dccd",
         "2e9c3eceb851dc2f7da1c34adca2d3a5",
@@ -50,15 +52,14 @@
         "adb02a9673edf6a287261d0cabb03e2c",
         "ae1613f8c32735e47ac6db34c6ccc10a",
         "af4892c2941d9f018e42da617cf44141",
-        "b00d0fc1a32810a497690fca971a05dd",
         "b1c96077aff22d67d048057cec485971",
         "bb95f55dbc410efa11b7e671c837ff19",
         "ca25f8a028241025358ae4eaa520cc00",
         "d2124a3953c41689540927710efa2652",
         "d3d9b304bbab8d6430f32dad13abc527",
+        "d6d6db21874b05236e6ed85c9b555ec2",
         "d8f37b4aa84da2aa7649e29df6013575",
         "dc6da62aaeca9cb4839f8e2736560bb3",
-        "de54294f6176c7a62a3ac3451b1d3cf9",
         "e108162523fd3b88ebf858338f3b7a71",
         "ed2b508388bd297b1231758479d93779",
         "edf54e58f7aa0f88789151ebc98e5bc6"
@@ -67,7 +68,7 @@
     {
       "topic": "agent-framework",
       "ring": "assess",
-      "weight": 4.343247472182046,
+      "weight": 3.9431370341845144,
       "signalCount": 5,
       "clusterCount": 5,
       "breadth": 2,
@@ -99,7 +100,7 @@
     {
       "topic": "context-and-memory",
       "ring": "trial",
-      "weight": 2.210172511909623,
+      "weight": 2.006566086658891,
       "signalCount": 3,
       "clusterCount": 3,
       "breadth": 3,
@@ -116,14 +117,14 @@
     {
       "topic": "inference-and-cost",
       "ring": "adopt",
-      "weight": 3.2923266344870146,
+      "weight": 2.9890295600760712,
       "signalCount": 6,
       "clusterCount": 6,
       "breadth": 4,
-      "recentClusters": 4,
-      "priorClusters": 2,
-      "momentum": 0.3333333333333333,
-      "ringReason": "momentum +0.333 >= 0; breadth 4 >= 3; momentum +0.333 < 0.5 -> adopt",
+      "recentClusters": 3,
+      "priorClusters": 3,
+      "momentum": 0,
+      "ringReason": "momentum +0.000 >= 0; breadth 4 >= 3; momentum +0.000 < 0.5 -> adopt",
       "signalIds": [
         "30786e87403c77e1ff846321a9e8d8ff",
         "515acf446d5b7348de99d05f12e52a87",
@@ -136,7 +137,7 @@
     {
       "topic": "dev-tooling",
       "ring": "trial",
-      "weight": 16.815539124986163,
+      "weight": 15.524992888651786,
       "signalCount": 22,
       "clusterCount": 22,
       "breadth": 7,
@@ -148,6 +149,7 @@
         "02818053ae3d8a55d2329a30ec9690d2",
         "1cf4fbb0da486b43b92867ed44e03d31",
         "23e82eaa45c2dd635634b0b940e7869b",
+        "2a873d65c8090c18b796f6fe5993729b",
         "2b3d1114313110f1f2a6f58335ff7a1f",
         "312c4ff667c9b7fbe83b0902b61fe634",
         "4038094135770151311d69861c46c097",
@@ -164,7 +166,6 @@
         "a33e50cf3f49b278c567c6a78c43717a",
         "a5ae20ae8000368a52508b2a0f993abe",
         "b179f74fa9ef1ff5932705d566c8f193",
-        "d3a1b5255b80183f2b0245523194aec8",
         "f858e6f5bc55ffad80332c650e863701",
         "fc0a64da1c9df5d9805699ca470122b2"
       ]
@@ -172,7 +173,7 @@
     {
       "topic": "product-and-business",
       "ring": "hold",
-      "weight": 3.9127098540281926,
+      "weight": 3.5522615803621367,
       "signalCount": 8,
       "clusterCount": 8,
       "breadth": 6,
@@ -194,7 +195,7 @@
     {
       "topic": "safety-and-governance",
       "ring": "hold",
-      "weight": 4.506026924125201,
+      "weight": 4.090920850205213,
       "signalCount": 9,
       "clusterCount": 9,
       "breadth": 5,
@@ -217,7 +218,7 @@
     {
       "topic": "eval-and-benchmark",
       "ring": "adopt",
-      "weight": 2.1227219003209576,
+      "weight": 1.92717163644026,
       "signalCount": 4,
       "clusterCount": 4,
       "breadth": 4,
@@ -235,7 +236,7 @@
   ],
   "unclassified": {
     "signalCount": 102,
-    "ratio": 0.5177664974619289
+    "ratio": 0.5151515151515151
   },
   "summary": {
     "adopt": 3,
