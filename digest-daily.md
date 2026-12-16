@@ -1,77 +1,82 @@
-# Agent Technology Radar — 日报 — 2026-12-15
+# Agent Technology Radar — 日报 — 2026-12-16
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 197 signal · 未归类 100 / 197（50.8%）
+窗口 336h · 输入 195 signal · 未归类 100 / 195（51.3%）
 
-## 今日新增 11 条信号
+## 今日新增 23 条信号
 
 ### 已确立（adopt）
 
 #### model-capability —— 模型能力与发布
 
-- **Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty** — rss:interconnects · https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek
-- **GPT-6.3 Astra is a beast at video creation and 3D modeling** — rss:simon-willison · https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
-
-#### safety-and-governance —— 安全与治理
-
-- **Package firewall now supports Python packages** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/
-
-#### eval-and-benchmark —— 评测与基准
-
-- **v2.1.347** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.347
-- **NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore** — rss:eugene-yan · https://eugeneyan.com/speaking/neurips-2026
-
-### 试用中（trial）
-
-#### context-and-memory —— 上下文与记忆
-
-- **Updated LLM Memory Calculator** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html
-
-#### dev-tooling —— 开发者工具与实践
-
-- **How teams across MIXI build software with Codex** — rss:openai-news · https://openai.com/business/customer-stories/mixi-codex
-- **At CodeRabbit, a designer turns ideas into software with Codex** — rss:openai-news · https://openai.com/business/customer-stories/coderabbit-design-production-codex
-- **Ollive AI keeps agents in check with the Decisions API and Codex** — rss:openai-news · https://openai.com/business/customer-stories/ollive-ai-decisions-api
-- **shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)** — rss:simon-willison · https://simonwillison.net/2026/Dec/13/shot-scraper-video/
-
-### 沉寂（hold）
+- **0.178.0** — github:openai-codex · https://github.com/openai/codex/releases/tag/rust-v0.178.0
+- **Release v0.74.0** — github:gemini-cli · https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0
+- **Release v0.30.3** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3
+- **How Gemini 4 is helping scientists accelerate their research** — rss:google-deepmind · https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+- **How Gemini 4 is helping scientists accelerate their research** — rss:google-ai · https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+- 还有 3 条
 
 #### inference-and-cost —— 推理与成本
 
-- **Programmatic Inference: Compiling Requests into Self-Verifying Programs** — rss:huggingface-blog · https://huggingface.co/blog/ibm-research/programmatic-inference
+- **We Have HR Departments. How About Cybersecurity Departments?** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html
 
-## 未归类（12）—— 未归入扇区，非主题
+#### eval-and-benchmark —— 评测与基准
 
-- **langchain==1.7.0** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0
-- **Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)** — rss:simon-willison · https://simonwillison.net/2026/Dec/14/refactoring-tables/
-- **Quoting Sarah Drasner** — rss:simon-willison · https://simonwillison.net/2026/Dec/14/sarah-drasner/
-- **sqlite-utils 4.4** — rss:simon-willison · https://simonwillison.net/2026/Dec/14/sqlite-utils/
-- **langchain-core==1.9.5** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5
-- 还有 7 条
+- **How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest** — rss:latent-space · https://latent.space/p/harbor/
+
+### 试用中（trial）
+
+#### dev-tooling —— 开发者工具与实践
+
+- **GitHub Copilot models deprecated on December 14, 2026** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/
+- **Kimi K3.1 Pro is now available in GitHub Copilot** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/
+- **SDK TypeScript Release v0.1.55** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.55
+- **v2.1.348** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.348
+- **Pull request artifacts are now in public preview** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/
+- 还有 6 条
+
+### 沉寂（hold）
+
+#### product-and-business —— 产品与商业
+
+- **GitHub Enterprise Cloud with data residency in India and Brazil is generally available** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/
+
+#### safety-and-governance —— 安全与治理
+
+- **Dynamic Weird Machine Programming** — rss:openai-news · https://openai.com/index/dynamic-weird-machine-programming
+
+## 未归类（20）—— 未归入扇区，非主题
+
+- **Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)** — rss:simon-willison · https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
+- **datasette-agent-sandbox-sprites 0.1a0** — rss:simon-willison · https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/
+- **datasette-agent-sandbox 0.1a0** — rss:simon-willison · https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/
+- **datasette-secrets 0.3a1** — rss:simon-willison · https://simonwillison.net/2026/Dec/15/datasette-secrets/
+- **GitHub Enterprise Server 3.23 is now generally available** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/
+- 还有 15 条
 
 ## 当前雷达
 
 | 扇区 | 环 | 源 | 事件（近/远） | 动量 |
 | --- | --- | --- | --- | --- |
-| model-capability | 已确立 | 13 | 21 / 14 | +0.20 |
+| model-capability | 已确立 | 14 | 21 / 13 | +0.24 |
 | agent-framework | 待观察 | 2 | 2 / 0 | +1.00 |
 | tool-and-protocol | 沉寂 | 0 | 0 / 0 | n/a |
-| context-and-memory | 试用中 | 4 | 4 / 0 | +1.00 |
-| inference-and-cost | 沉寂 | 4 | 3 / 4 | -0.14 |
-| dev-tooling | 试用中 | 7 | 20 / 4 | +0.67 |
-| product-and-business | 沉寂 | 6 | 2 / 6 | -0.50 |
-| safety-and-governance | 已确立 | 6 | 5 / 3 | +0.25 |
-| eval-and-benchmark | 已确立 | 6 | 3 / 3 | +0.00 |
+| context-and-memory | 已确立 | 4 | 2 / 2 | +0.00 |
+| inference-and-cost | 已确立 | 4 | 3 / 3 | +0.00 |
+| dev-tooling | 试用中 | 7 | 21 / 5 | +0.62 |
+| product-and-business | 沉寂 | 4 | 2 / 3 | -0.20 |
+| safety-and-governance | 沉寂 | 4 | 3 / 4 | -0.14 |
+| eval-and-benchmark | 已确立 | 5 | 4 / 2 | +0.33 |
 
 > 动量 = 窗口后半段 vs 前半段的事件数对比，未含时间衰减。
 
 ## 健康指标
 
-未归类 100 / 197（50.8%）
+未归类 100 / 195（51.3%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-15T01:44:28.000Z · src 2026-12-15T01:44:28.552Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-16T02:20:12.000Z · src 2026-12-16T02:20:12.766Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*
