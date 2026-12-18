@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:05:49.856Z",
+  "generatedAt": "2026-12-18T12:45:59.203Z",
   "windowHours": 336,
   "taxonomyVersion": "v1",
   "inputSignalCount": 192,
@@ -7,14 +7,13 @@
   "topics": [
     {
       "topic": "model-capability",
-      "weight": 22.40265313891363,
-      "signalCount": 42,
-      "clusterCount": 35,
-      "sourceDiversity": 13,
+      "weight": 19.186459311272365,
+      "signalCount": 33,
+      "clusterCount": 26,
+      "sourceDiversity": 12,
       "undatedClusters": 0,
       "signalIds": [
         "02541f2ca826ab29eb3ce8d9619c4948",
-        "04660fb61b4ab31293484d137e95147e",
         "05d4476ed84f7278b3988b38ab66b093",
         "1f2e8867d85cf1500217d93248777407",
         "1f4e58095f913588e58e9c58e352dccd",
@@ -23,60 +22,53 @@
         "259b1d3a1edf7a81c19f047185c65975",
         "2e9c3eceb851dc2f7da1c34adca2d3a5",
         "2f23103bd73b21fb5d55dd8b8ff1c88b",
-        "2f63e08576da75530e7a5d64000f308f",
-        "3913a058f95a4efad9a352e5a70b8e5b",
+        "30d17c4767288a68b27d712a5837339d",
         "4193f1905bd877d2ff12e832c26b7aa0",
         "4394a543e5e5066dbce44a900e2b899c",
         "446c3deefeea92200760449fc882419c",
         "45260d365759c897797abba20db298a3",
         "464ca866ce165454ab00afc126688325",
         "4f8e875fe4c184517f63d967940e6255",
-        "534d8ca5663fa2350a1357453adec62c",
         "545de242af475197ce5ddf09c5d89478",
-        "6da70341a736b1ebade015ff135614f2",
+        "72d9461b53f32490dfc9c54e998cdd4c",
         "73a2eec819dd7cf803bd0c9a0416df2a",
         "8127e6346891a4157346c5a378eb7bad",
-        "86625278e74fe800e68f7035733d328b",
+        "914822719820053fe89fb8f5ac9cc1d3",
         "92c0173f270424d75c5d1891487e81c2",
         "9da16558b18437fef3768431b4e9f768",
-        "a3e5bd1a9af1e4766b57c11d786f33cb",
         "abf86a9f4c2869e3dd15ff406cdcaa66",
         "adb02a9673edf6a287261d0cabb03e2c",
         "ae1613f8c32735e47ac6db34c6ccc10a",
-        "af4892c2941d9f018e42da617cf44141",
         "b1c96077aff22d67d048057cec485971",
-        "bb95f55dbc410efa11b7e671c837ff19",
-        "ca25f8a028241025358ae4eaa520cc00",
-        "df206ab10311f120ac293f407edb01c1",
         "e108162523fd3b88ebf858338f3b7a71",
         "e62662b3b7154828a982ab0b914d5b63",
-        "ebec61ad01949f4a514dfdfed1746d32",
         "ebfaa8865054d28085131a79e3d841fe",
+        "ecd078eccb978055e6c5fcb3ee21afc6",
         "ed2b508388bd297b1231758479d93779",
-        "edf54e58f7aa0f88789151ebc98e5bc6",
         "f7a4a4fecda78e3dc2aada87ec6494b2"
       ]
     },
     {
       "topic": "dev-tooling",
-      "weight": 16.84691997416657,
-      "signalCount": 24,
-      "clusterCount": 24,
-      "sourceDiversity": 7,
+      "weight": 19.163978612823,
+      "signalCount": 26,
+      "clusterCount": 26,
+      "sourceDiversity": 9,
       "undatedClusters": 0,
       "signalIds": [
         "02818053ae3d8a55d2329a30ec9690d2",
-        "16cde9156b0de388a9dc1677df8a0ded",
+        "115512fe91bab4e50ca91ee899c4acd2",
         "312c4ff667c9b7fbe83b0902b61fe634",
         "3aba20c26fbcbb38df89f055e452148a",
         "46c093ac714c98e160c8a856413134b9",
         "478e1f11b9534da8669e9d5298cfe0ac",
-        "47fb563d97e0264848a236997aac5ecb",
-        "55606a5fb0a5a16d2aa5a7f754e3ccc7",
         "698d3001488eb2f1406c2cd38b74bf67",
         "69f72a196448172926b812250abd2b5f",
         "7b718c0c00a0e1ddde92119d3f3cb946",
-        "9e126c4907bde04b56e12050eec8ec1d",
+        "7d036e81dfff19cb38a9590f10215b9e",
+        "8e53920d13d81735072551001f236537",
+        "93ef53bda453bce04b5c4ff409d96b55",
+        "97528fdac7e3f9efaecc02ceadbfa5dd",
         "a048a5e6f8802f67218e114e88f9d027",
         "a33e50cf3f49b278c567c6a78c43717a",
         "a5ae20ae8000368a52508b2a0f993abe",
@@ -85,134 +77,135 @@
         "a9fa025afce19a5552f86023e2843072",
         "ab71a9f9d0e9aff51f6e0caee8cc9589",
         "ae2ee50cf09fcea4b863b2f680bf7941",
-        "b179f74fa9ef1ff5932705d566c8f193",
+        "bb04cd2c1b825e51e26d3477923ddb43",
         "c63660ae80530ca12ff88de4ef24cc94",
         "ddec876c5652c2f6c850813e2de3c1bf",
-        "f858e6f5bc55ffad80332c650e863701"
+        "e988c9a1d4625eb71654b0c46fbde64e",
+        "fc6e3b4c10a4ec6e160cd0228dd395b4"
       ]
     },
     {
       "topic": "inference-and-cost",
-      "weight": 3.4376399133591633,
-      "signalCount": 6,
-      "clusterCount": 6,
+      "weight": 5.767180265321681,
+      "signalCount": 9,
+      "clusterCount": 9,
       "sourceDiversity": 4,
       "undatedClusters": 0,
       "signalIds": [
         "1fcfba9c61e5dc1ecdc663cc0193075b",
         "515acf446d5b7348de99d05f12e52a87",
+        "629e0e5a44b51551906eb61abc9b4f9b",
+        "8697c1bd375ce3b47351cee6e2b1e490",
         "88379883cddabe0f1d6139fe5f06a4fa",
         "89d96d1f4a173f28723b6ed8c5610707",
         "bc0ee4eb85296331142ec5b7be19ae55",
+        "ee7a81a58d50864ab5b0716fecf1bd6f",
         "ff5741793320ea1d9f7031ab0d47c7ce"
       ]
     },
     {
-      "topic": "eval-and-benchmark",
-      "weight": 3.320968412530714,
-      "signalCount": 6,
-      "clusterCount": 6,
-      "sourceDiversity": 5,
-      "undatedClusters": 0,
-      "signalIds": [
-        "2e837c1cf9f935fe87e68d1c4d55f22f",
-        "4cbdf18b8adf0c6195b258a10b8d646f",
-        "4d5b332fae17d6873648ffca9a1170c8",
-        "5dc94b534a6b03c55b4b25024eb42239",
-        "acc40b38f81b8cd47af9ecabf706a5df",
-        "edea7b6ca9d5fff12128400df65ef88b"
-      ]
-    },
-    {
       "topic": "context-and-memory",
-      "weight": 3.05860334655858,
+      "weight": 3.293265790614681,
       "signalCount": 5,
       "clusterCount": 5,
-      "sourceDiversity": 5,
+      "sourceDiversity": 4,
       "undatedClusters": 0,
       "signalIds": [
         "317299ac17e85c8c8e99502676ed23f9",
+        "3451be88e8cdbd5c32562cb40af8f440",
         "393010ecac9cd72aa84752b676fce6d3",
-        "70be481f8708ed742d0f947737373fa4",
-        "80e5473d509566515a5112802c5fca9a",
-        "864d8c7f740482911eb4c2cf90882872"
+        "64bfa3762a49c6a7d116511bbfb3703f",
+        "70be481f8708ed742d0f947737373fa4"
+      ]
+    },
+    {
+      "topic": "tool-and-protocol",
+      "weight": 2.7063658268414232,
+      "signalCount": 3,
+      "clusterCount": 3,
+      "sourceDiversity": 2,
+      "undatedClusters": 0,
+      "signalIds": [
+        "275a0c2d2252fbe1918d14e11dca17f8",
+        "f82d7b1ac511eda6c91bef655cea1b5c",
+        "fddefb661f9c01cd98e0823da47b0c94"
       ]
     },
     {
       "topic": "product-and-business",
-      "weight": 2.685125463369687,
+      "weight": 2.5703762871775755,
       "signalCount": 4,
       "clusterCount": 4,
       "sourceDiversity": 3,
       "undatedClusters": 0,
       "signalIds": [
         "2b59b3949b1e8ad182d476b0cf4b92cc",
-        "48bb2a1f876b858ced085c0b258876b9",
         "4b10b01ca29ed4b85ec26337f0673ed6",
-        "5df7030fd72c07aa2784ff55fbd4cbe8"
+        "5df7030fd72c07aa2784ff55fbd4cbe8",
+        "5ee932d30ac3b35c5c55b906e06b930b"
       ]
     },
     {
       "topic": "safety-and-governance",
-      "weight": 2.452460313829289,
-      "signalCount": 5,
-      "clusterCount": 5,
-      "sourceDiversity": 4,
+      "weight": 2.47509336582939,
+      "signalCount": 4,
+      "clusterCount": 4,
+      "sourceDiversity": 3,
       "undatedClusters": 0,
       "signalIds": [
         "5942e5880306c846a80c5691a1afa67a",
+        "9a74d8c7e094b46680d1ac03b9d3635c",
         "9b1878a6800fcc840d78753cfc227055",
-        "af6d8d7dbff5c83f66ea41961a50ac3b",
-        "b5ff4c5bbbb32474c24abfc8c07efb05",
-        "f6755d2616fa035c2de6c66c64efb01c"
+        "b5ff4c5bbbb32474c24abfc8c07efb05"
       ]
     },
     {
-      "topic": "tool-and-protocol",
-      "weight": 1.8449947116690097,
-      "signalCount": 2,
-      "clusterCount": 2,
-      "sourceDiversity": 2,
+      "topic": "eval-and-benchmark",
+      "weight": 2.062975033400924,
+      "signalCount": 4,
+      "clusterCount": 4,
+      "sourceDiversity": 4,
       "undatedClusters": 0,
       "signalIds": [
-        "275a0c2d2252fbe1918d14e11dca17f8",
-        "f9762f187c060ce8c51de9ce4b35616a"
+        "2e837c1cf9f935fe87e68d1c4d55f22f",
+        "5dc94b534a6b03c55b4b25024eb42239",
+        "acc40b38f81b8cd47af9ecabf706a5df",
+        "edea7b6ca9d5fff12128400df65ef88b"
       ]
     },
     {
       "topic": "agent-framework",
-      "weight": 1.080064129636734,
-      "signalCount": 2,
-      "clusterCount": 2,
-      "sourceDiversity": 2,
+      "weight": 0.4743452002910249,
+      "signalCount": 1,
+      "clusterCount": 1,
+      "sourceDiversity": 1,
       "undatedClusters": 0,
       "signalIds": [
-        "765390d0d7f993d072f93bdd936fd9b4",
-        "e10e197f3c77be658b5c6b2ac2bd7a4b"
+        "765390d0d7f993d072f93bdd936fd9b4"
       ]
     }
   ],
   "unclassified": {
-    "signalCount": 96,
-    "clusterCount": 96,
-    "ratio": 0.5,
+    "signalCount": 103,
+    "clusterCount": 103,
+    "ratio": 0.5364583333333334,
     "signalIds": [
       "00196b41797e1668255229baa960fd76",
+      "00d0bbf95972ebcda94f21dc13201972",
       "05c2408828d36bd2600231f6dba1dc61",
       "08b3c6c98c27fbfbb42c3ec59000d879",
-      "0a898e866c707598df947dee53658454",
       "0b8d48c7f4a965b776498f268810485c",
-      "0bd1f582f0fd6c3a59a4e05905160434",
       "0c26532c0453e30154a7087c24b1a1c0",
       "0d06d880cc8c4b2163d0568017180b70",
       "0dda8602b27f354b514a4cf300872d16",
       "0e83994cd7826a5202ee3b94a8290d4c",
       "1472e50930f16c5e592d3d9a98d591eb",
       "1e45163d3e75e8e73b93deae4519afbe",
+      "1fe535af835746e711ed775526bd58b7",
       "25ccb7edb73b973e849d956c0557f865",
+      "260720c5e043f76b627e33a9669f7c26",
       "2851ed3190ad71e58878aa66722998ae",
       "296f42140dca94eb0ec4ba1d62fc5414",
-      "2c49c0f2301b7902111653402aeaa2fd",
       "2c660b56fa659a74da7c0b4a38abbb87",
       "2c6dcf7159f94646f4b5872664fcbf7e",
       "30769139a1129c6bb1fb5f3d294f04bb",
@@ -225,18 +218,24 @@
       "3bd5dac348d513ef694f31ca596dab7e",
       "3fe1e3273920bf9cb9d3eeb451a207a6",
       "40ee04d31bc1a3a1ba7a2074eeea0d90",
+      "40f6eb58b2dd98ccdde0fde755999114",
+      "413a6ef1af632f67a4f1d61be411ef29",
       "41e4133b7545aa4bd65acc9a478d8df1",
       "42be0ac11a50ebb491453d3a923004b8",
       "4a61cc2045bf451774c4ad0466c33b16",
       "4b6e3a6dceadb65542d39692c2980b1a",
       "4d041c13ca6eba5a4d595a7e250ae304",
+      "543b6781a2ddf9348f11bed4a8793448",
+      "57d5ca0d23fa0fa94e595075c1132844",
       "59eb020d456e631e08fe57703c1ffb32",
       "5c9225169e740e87397367411a4820b8",
+      "648fe07775e1500430e70dedc6a88bdd",
       "655f7212bbda374d258181e97fbd8a69",
       "6757b5bf8adbe5bf08aad69953c80806",
       "67704220b450d67ec52e474b3639e321",
       "677214069cd00df99acb9048858171d0",
       "68164bdc903f5da765e6148de00ed427",
+      "68ba126187eabb5e3ff9fd9afc8c35e3",
       "6927d5509024d67392ab081095d2fd7e",
       "6b1a4b13c21e5de0b0634eaa7105ee39",
       "6f79debbaf6f21f5c1b6a6561f4b50a8",
@@ -244,11 +243,8 @@
       "766610b1923699f0c5253e16e68d8ff0",
       "77c167b55ea6b26e2625631d2a58540b",
       "7c69d00820a751397c602e56f7a1c6c3",
-      "7ebd966c6af7f161f46e0d6dad8a2edb",
-      "809c6546df9007246d3c4fc0e7147030",
       "86cbe99682c64ee4775ed12edc755752",
       "883e61bf4e347d9b6b5d891e40a36058",
-      "89c5496185d9fdb4b8b91bfa89783592",
       "8acca621589de81352f8f60c8a666922",
       "8bfadcbf4400addf2cb2a7b7f04cb783",
       "8dea727e9915aecde92c4f85be907bed",
@@ -256,14 +252,15 @@
       "97deb9278fb14a81c84e60ae2a0d6c39",
       "98add9b6648ab199eff8338041fffd22",
       "9a1e4fb6e9b965b88e01290a36364f9b",
+      "9e19ba226c0e67fa3959858f38753a68",
       "9f25a1e4ba2fcd68ae196763728c6a3c",
+      "9fca899b140532084a404c542b511112",
       "a27b75dd67ab42416beb365c83e6ea5d",
       "a30e97a5def8505c26d051b8c98e9d11",
       "a31bf87f3c91af3aaedef5fd180afba0",
       "a31bf87f3c91af3aaedef5fd180afba0",
       "a3a5977580ddae18443b8aa132e968ea",
       "a486e376fa68ab0fbd75e851a0b75141",
-      "af1aa8e7d3e1760a66f051216a22402b",
       "b1024ea83a5e65ac7ad82fd8244e41d6",
       "b19d12b68fe889fd55634c4acb7cdfef",
       "b3029ea8e2844888a3496c04f7b6d251",
@@ -275,18 +272,21 @@
       "c297c61bfb3b13f4671c3a8f98d0314d",
       "c2e63bf5e7abf6af15eaa54807b9ba11",
       "c402ae202cd9948776e4d9f052805e1f",
+      "c8ebc6146fe3877b4d8f77ec6b38978f",
       "cc5fc8217e61dc4f618588302b755de5",
-      "cf22e850e8861c93a77ed84cc52f3c02",
       "d7295ae2cc33a7a55863cf1871167b46",
       "d99178108e6bbc0b505b631dec49684c",
-      "da0d3dc3064095bc8ed7ca56e6cd41c1",
       "dc44308cedbe1712c7babff0211de745",
       "de63a83d1eff78a9dd59d92b770f9b27",
       "e40b7acdee57e002b20d30f6b292d660",
       "e9020a708a482b12e16c56fc8eda1acb",
+      "ea948811201e62ab1d5d41ea6d732621",
+      "eae4f4856bb7f7a24ab237da6f25de2d",
       "ec32fec349da6c8edc1c5e6953cd4195",
       "ee87d811b9fa03c4bd889d747d1e306d",
       "f25e1992ab5b2497805afe95fdd4a0b3",
+      "f593aaeb8348570e64ea68a6d61fde26",
+      "f6490c5938cfeb4dd95355babb1fb456",
       "f65d3e96296df94ad3607571e657c19f",
       "f79aa6347686387a85c30d2af4020ed1",
       "f986e84fdd0d709707099943539b3c84",
@@ -297,6 +297,17 @@
   },
   "clusters": [
     {
+      "clusterId": "00b9a2dfda0c06cd36b1e115a7403b1f",
+      "topic": "unclassified",
+      "signalIds": [
+        "57d5ca0d23fa0fa94e595075c1132844"
+      ],
+      "primaryUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-18T05:00:13.000Z",
+      "weight": 0.9684789880146331
+    },
+    {
       "clusterId": "00fff88397823154e0a2a4472472cf98",
       "topic": "unclassified",
       "signalIds": [
@@ -305,7 +316,7 @@
       "primaryUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T22:09:17.000Z",
-      "weight": 0.3856442485519401
+      "weight": 0.34976407734579823
     },
     {
       "clusterId": "01b0dfe673a69d4e3917543338cdcfa7",
@@ -316,7 +327,7 @@
       "primaryUrl": "https://openai.com/index/norad-tracks-santa-2026",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T20:00:00.000Z",
-      "weight": 0.7644620411841077
+      "weight": 0.6933368292270357
     },
     {
       "clusterId": "0221432cd879d689ef46f7e33593016a",
@@ -327,7 +338,7 @@
       "primaryUrl": "https://openai.com/index/expanding-ai-access-california-government",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-04T16:00:00.000Z",
-      "weight": 0.27934808203699957
+      "weight": 0.25335765939429034
     },
     {
       "clusterId": "032fa7a2b1f81b293e67ae19dece6bed",
@@ -338,7 +349,7 @@
       "primaryUrl": "https://openai.com/index/dynamic-weird-machine-programming",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T18:00:00.000Z",
-      "weight": 0.8370984164559284
+      "weight": 0.7592151481027541
     },
     {
       "clusterId": "03ec2d1758f7f68260ffdf8fff9a99a7",
@@ -349,7 +360,7 @@
       "primaryUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T20:03:38.000Z",
-      "weight": 0.9321225231230206
+      "weight": 0.8453982536950779
     },
     {
       "clusterId": "03fd8a9d3ea97a5d14cbf9fe95bd8e84",
@@ -360,7 +371,7 @@
       "primaryUrl": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-06T05:37:01.000Z",
-      "weight": 0.32624918520055435
+      "weight": 0.29589510455546564
     },
     {
       "clusterId": "0468cd80152c6c80b9354aa01de07641",
@@ -371,7 +382,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T23:52:55.000Z",
-      "weight": 0.7768045653034064
+      "weight": 0.7045310103328465
     },
     {
       "clusterId": "050578c896e1f0312983be33bebeba59",
@@ -382,7 +393,7 @@
       "primaryUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T14:59:34.000Z",
-      "weight": 0.5563792224741657
+      "weight": 0.5046139444157676
     },
     {
       "clusterId": "05060a59a85db8d6e0ece8db40630e7e",
@@ -393,7 +404,7 @@
       "primaryUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T12:20:44.000Z",
-      "weight": 0.9029192585145716
+      "weight": 0.8189120479766911
     },
     {
       "clusterId": "053aa23a8fa514d6e2299a01924d6c9d",
@@ -404,18 +415,18 @@
       "primaryUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T18:15:07.000Z",
-      "weight": 0.9251928139572501
+      "weight": 0.8391132816210967
     },
     {
-      "clusterId": "053b043ba849e75456539cc47aea9a0a",
-      "topic": "safety-and-governance",
+      "clusterId": "0952149cbc52b21c3c0b55048cc6da7f",
+      "topic": "unclassified",
       "signalIds": [
-        "f6755d2616fa035c2de6c66c64efb01c"
+        "9e19ba226c0e67fa3959858f38753a68"
       ],
-      "primaryUrl": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "primaryUrl": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-10T07:35:15.000Z",
-      "weight": 0.48876208256859943
+      "publishedAtLatest": "2026-12-17T16:20:31.000Z",
+      "weight": 0.9191839997355231
     },
     {
       "clusterId": "0a523ee7a0ae348d3efec73cc4d0bba3",
@@ -426,7 +437,7 @@
       "primaryUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T00:01:25.000Z",
-      "weight": 0.7772587396002353
+      "weight": 0.70494292845293
     },
     {
       "clusterId": "0a7d8e2985b8d4fc556001c95e862ca0",
@@ -437,29 +448,7 @@
       "primaryUrl": "https://openai.com/index/enterprise-ai-in-2027",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T06:00:00.000Z",
-      "weight": 0.7966625055339722
-    },
-    {
-      "clusterId": "0acc6cab30743be25d58e14bfd7977c1",
-      "topic": "model-capability",
-      "signalIds": [
-        "2f63e08576da75530e7a5d64000f308f"
-      ],
-      "primaryUrl": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-09T23:56:27.000Z",
-      "weight": 0.47358273747172075
-    },
-    {
-      "clusterId": "0b36279e018525e9146c97d30483c7e8",
-      "topic": "model-capability",
-      "signalIds": [
-        "af4892c2941d9f018e42da617cf44141"
-      ],
-      "primaryUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-09T22:58:54.000Z",
-      "weight": 0.47171228333094145
+      "weight": 0.7225413765416309
     },
     {
       "clusterId": "0d17d6aa2fce9430a5bb177fd8df665a",
@@ -470,7 +459,7 @@
       "primaryUrl": "https://huggingface.co/blog/training-swarms-part-2",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T00:00:00.000Z",
-      "weight": 0.5230053918304409
+      "weight": 0.4743452002910249
     },
     {
       "clusterId": "0decb694507f8ec2ce593461c6b54213",
@@ -481,7 +470,7 @@
       "primaryUrl": "https://cursor.com/changelog/multiplayer-slack",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T00:00:00.000Z",
-      "weight": 0.3519565288061756
+      "weight": 0.31921064822296197
     },
     {
       "clusterId": "1117a25011206e0825388201a01f8cad",
@@ -492,7 +481,7 @@
       "primaryUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T21:59:07.000Z",
-      "weight": 0.6322730429377701
+      "weight": 0.5734466372158653
     },
     {
       "clusterId": "134de03018c3e012807423270dd224cd",
@@ -503,7 +492,7 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T17:53:56.000Z",
-      "weight": 0.8367492753381378
+      "weight": 0.7588984909209445
     },
     {
       "clusterId": "13aee15aa120956f9d481660c2d7ba72",
@@ -514,7 +503,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T23:35:39.000Z",
-      "weight": 0.6364840806910648
+      "weight": 0.5772658818694026
     },
     {
       "clusterId": "1448e32f4e5e2fa44e487932388531da",
@@ -525,7 +514,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T16:35:00.000Z",
-      "weight": 0.9188452151091352
+      "weight": 0.8333562605769382
     },
     {
       "clusterId": "15228b1361b9a7de9179005e73b0f7e7",
@@ -536,7 +525,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-13T22:16:51.000Z",
-      "weight": 0.6989378197045063
+      "weight": 0.6339089524839762
     },
     {
       "clusterId": "174fe6e738bff2e9a5952b13ece495a0",
@@ -547,18 +536,7 @@
       "primaryUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T09:00:00.000Z",
-      "weight": 0.44527078669361553
-    },
-    {
-      "clusterId": "1755e163241556fffd92c7d9d7ee243b",
-      "topic": "context-and-memory",
-      "signalIds": [
-        "80e5473d509566515a5112802c5fca9a"
-      ],
-      "primaryUrl": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-11T08:00:33.000Z",
-      "weight": 0.5405767377934783
+      "weight": 0.4038429886137781
     },
     {
       "clusterId": "19345ae9cae1ee744b74a6fd0fd29dd6",
@@ -569,7 +547,7 @@
       "primaryUrl": "https://latent.space/p/decision-models-security/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T14:00:00.000Z",
-      "weight": 0.5018659301921212
+      "weight": 0.4551725448624092
     },
     {
       "clusterId": "1a0fa94cb278dcebeca720dcc45a970b",
@@ -580,7 +558,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T22:50:58.000Z",
-      "weight": 0.8540159349197015
+      "weight": 0.7745586680921756
     },
     {
       "clusterId": "1b0d6a2246cdee5ac48f1e49d1136ae4",
@@ -591,7 +569,7 @@
       "primaryUrl": "https://machinelearning.apple.com/research/rubrics-privileged-information",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T00:00:00.000Z",
-      "weight": 0.3519565288061756
+      "weight": 0.31921064822296197
     },
     {
       "clusterId": "1b139fde4f3f9852e2f2c0ef9bb4f991",
@@ -602,7 +580,7 @@
       "primaryUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T09:55:26.000Z",
-      "weight": 0.8096650246783534
+      "weight": 0.734334147025781
     },
     {
       "clusterId": "1baf468d7f9b11e75ac959dadf35d08b",
@@ -613,7 +591,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T23:54:15.000Z",
-      "weight": 0.9470221965778056
+      "weight": 0.8589116680873184
     },
     {
       "clusterId": "1baf468d7f9b11e75ac959dadf35d08b",
@@ -624,7 +602,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T22:37:40.000Z",
-      "weight": 0.942048076001197
+      "weight": 0.8544003375006004
     },
     {
       "clusterId": "1c262c0e356e50a154643603b2a4f8c3",
@@ -635,7 +613,7 @@
       "primaryUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T17:00:00.000Z",
-      "weight": 0.41682588362016804
+      "weight": 0.3780445868068468
     },
     {
       "clusterId": "1ce45b8ee3f834afbd027f7b14d54055",
@@ -646,7 +624,18 @@
       "primaryUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T21:09:50.000Z",
-      "weight": 0.7681418630768153
+      "weight": 0.6966742821099261
+    },
+    {
+      "clusterId": "1dd0cab41871a4ddd2570837346ce01f",
+      "topic": "unclassified",
+      "signalIds": [
+        "f6490c5938cfeb4dd95355babb1fb456"
+      ],
+      "primaryUrl": "https://latent.space/p/ainews-claude-conjectures/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-18T03:39:31.000Z",
+      "weight": 0.9631194888475224
     },
     {
       "clusterId": "1e79708ac17fcf9d0a1bececc7d160a2",
@@ -657,7 +646,7 @@
       "primaryUrl": "https://huggingface.co/blog/phonon-15-languages",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T00:00:00.000Z",
-      "weight": 0.47369835991844716
+      "weight": 0.4296256729335838
     },
     {
       "clusterId": "1f6d0b9769e8161f69e08b93955c25f5",
@@ -668,7 +657,18 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T15:15:05.000Z",
-      "weight": 0.5569731944826755
+      "weight": 0.5051526535299465
+    },
+    {
+      "clusterId": "20de3d5b16d9bb534ac88f40d73f2210",
+      "topic": "unclassified",
+      "signalIds": [
+        "9fca899b140532084a404c542b511112"
+      ],
+      "primaryUrl": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-18T08:03:51.000Z",
+      "weight": 0.980785969738446
     },
     {
       "clusterId": "2301578e9fcbbf6032e872174a72e464",
@@ -679,7 +679,18 @@
       "primaryUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T16:37:34.000Z",
-      "weight": 0.753894264089657
+      "weight": 0.6837522734637498
+    },
+    {
+      "clusterId": "25f93107d19b05e167f0c74b20a97a8a",
+      "topic": "unclassified",
+      "signalIds": [
+        "413a6ef1af632f67a4f1d61be411ef29"
+      ],
+      "primaryUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T23:52:08.000Z",
+      "weight": 0.9481773470010634
     },
     {
       "clusterId": "2624476607f321300e1b1b009971d4d4",
@@ -690,33 +701,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T22:41:58.000Z",
-      "weight": 0.7730238837330641
-    },
-    {
-      "clusterId": "26c8b771abae76cb711e49d6e8f50ef4",
-      "topic": "model-capability",
-      "signalIds": [
-        "2f23103bd73b21fb5d55dd8b8ff1c88b",
-        "4394a543e5e5066dbce44a900e2b899c",
-        "45260d365759c897797abba20db298a3",
-        "df206ab10311f120ac293f407edb01c1",
-        "ebec61ad01949f4a514dfdfed1746d32"
-      ],
-      "primaryUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
-      "sourceDiversity": 2,
-      "publishedAtLatest": "2026-12-17T01:19:53.000Z",
-      "weight": 1.905230455629003
-    },
-    {
-      "clusterId": "29dedcaa41470c09acafa3f05e78c9c3",
-      "topic": "unclassified",
-      "signalIds": [
-        "cf22e850e8861c93a77ed84cc52f3c02"
-      ],
-      "primaryUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-10T15:05:52.000Z",
-      "weight": 0.5041441846234165
+      "weight": 0.7011020817123516
     },
     {
       "clusterId": "2a555812411012fa4c19fd4107a5804b",
@@ -727,7 +712,7 @@
       "primaryUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T09:18:08.000Z",
-      "weight": 0.49223220363052894
+      "weight": 0.4464351359813762
     },
     {
       "clusterId": "2ceb298010de5bbad9acbaf2bcc31ceb",
@@ -738,7 +723,7 @@
       "primaryUrl": "https://github.com/google/adk-python/releases/tag/v2.17.0",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-17T00:11:34.000Z",
-      "weight": 0.9481505573600334
+      "weight": 0.8599350466788338
     },
     {
       "clusterId": "2dc5a3a328b350e63a3344f58138f3dc",
@@ -749,7 +734,7 @@
       "primaryUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T00:52:04.000Z",
-      "weight": 0.5795159248933092
+      "weight": 0.5255980182217227
     },
     {
       "clusterId": "2e76c036ce569dc0a1bc53ca579c004f",
@@ -760,7 +745,7 @@
       "primaryUrl": "https://latent.space/p/lovable/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T21:51:50.000Z",
-      "weight": 0.5184162254868189
+      "weight": 0.470183007964832
     },
     {
       "clusterId": "2ed6963d7f4f8a739f6ec01635a5e3a9",
@@ -771,7 +756,7 @@
       "primaryUrl": "https://openai.com/index/honoring-human-rights-defenders",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T14:00:00.000Z",
-      "weight": 0.5018659301921212
+      "weight": 0.4551725448624092
     },
     {
       "clusterId": "2ef502b5d2f58ff7751b52d1175d9bde",
@@ -783,7 +768,18 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "sourceDiversity": 2,
       "publishedAtLatest": "2026-12-16T16:00:35.000Z",
-      "weight": 1.8333464055931907
+      "weight": 1.6627726626685924
+    },
+    {
+      "clusterId": "30c180a3bc8984bb6bd0dbdc45c03992",
+      "topic": "model-capability",
+      "signalIds": [
+        "ecd078eccb978055e6c5fcb3ee21afc6"
+      ],
+      "primaryUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T17:00:00.000Z",
+      "weight": 0.9216830264312708
     },
     {
       "clusterId": "31ce63f31f3a85aa5a594d20f6edadd6",
@@ -794,7 +790,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T23:54:07.000Z",
-      "weight": 0.857732549769417
+      "weight": 0.7779294907315423
     },
     {
       "clusterId": "322a51c175f2962890298057374e01c2",
@@ -805,7 +801,7 @@
       "primaryUrl": "https://latent.space/p/apify/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T16:00:00.000Z",
-      "weight": 0.41510965458834115
+      "weight": 0.3764880349690196
     },
     {
       "clusterId": "3398e31d6872320f92720ffc0ce7b9c6",
@@ -816,29 +812,18 @@
       "primaryUrl": "https://huggingface.co/blog/ssh-post-quantum",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T00:00:00.000Z",
-      "weight": 0.38859151272393355
+      "weight": 0.35243712935599253
     },
     {
-      "clusterId": "34829bcd0c29800cfdaabd41cba0ee78",
-      "topic": "model-capability",
+      "clusterId": "34b81410746f70c7c85aea5549558dda",
+      "topic": "inference-and-cost",
       "signalIds": [
-        "edf54e58f7aa0f88789151ebc98e5bc6"
+        "629e0e5a44b51551906eb61abc9b4f9b"
       ],
-      "primaryUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "primaryUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T23:53:06.000Z",
-      "weight": 0.2613786486588504
-    },
-    {
-      "clusterId": "34b64bc2d93efee9df71e791d07c3593",
-      "topic": "dev-tooling",
-      "signalIds": [
-        "f858e6f5bc55ffad80332c650e863701"
-      ],
-      "primaryUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-11T04:46:14.000Z",
-      "weight": 0.5334015376456425
+      "publishedAtLatest": "2026-12-17T19:24:18.000Z",
+      "weight": 0.930874165244233
     },
     {
       "clusterId": "35245116b76c93492eec707b0a0fe89b",
@@ -849,7 +834,7 @@
       "primaryUrl": "https://latent.space/p/multiply/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T22:44:03.000Z",
-      "weight": 0.38656731737372196
+      "weight": 0.3506012642505414
     },
     {
       "clusterId": "35330cbdd5d659b22e2a828d173a3934",
@@ -859,8 +844,8 @@
       ],
       "primaryUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-10T17:00:35.000Z",
-      "weight": 0.5081368258819888
+      "publishedAtLatest": "2026-12-17T17:00:35.000Z",
+      "weight": 0.9217199983528301
     },
     {
       "clusterId": "36c07ea417bb7e2032eb21372cb5de27",
@@ -871,7 +856,7 @@
       "primaryUrl": "https://openai.com/index/investing-in-san-francisco-housing",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T15:00:00.000Z",
-      "weight": 0.5039408443020682
+      "weight": 0.4570544098765056
     },
     {
       "clusterId": "37093acf6dd3d52311563171f869a18f",
@@ -882,7 +867,7 @@
       "primaryUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T17:06:40.000Z",
-      "weight": 0.5083494331237176
+      "weight": 0.4610528255339182
     },
     {
       "clusterId": "37a44cce234362a4c656f9fcb9f3f202",
@@ -893,7 +878,7 @@
       "primaryUrl": "https://eugeneyan.com/speaking/neurips-2026",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T00:00:00.000Z",
-      "weight": 0.5774447687148531
+      "weight": 0.5237195615028248
     },
     {
       "clusterId": "396c142e70611631746929a76ee0a539",
@@ -904,7 +889,7 @@
       "primaryUrl": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T00:00:00.000Z",
-      "weight": 0.47369835991844716
+      "weight": 0.4296256729335838
     },
     {
       "clusterId": "3a84085b1132f35cd1369c2fa1227cf4",
@@ -915,7 +900,7 @@
       "primaryUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T18:01:30.000Z",
-      "weight": 0.837184765017362
+      "weight": 0.7592934628320244
     },
     {
       "clusterId": "3ac50e929f63583f575ebf399af9b10d",
@@ -926,7 +911,7 @@
       "primaryUrl": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T00:00:00.000Z",
-      "weight": 0.8580796286022777
+      "weight": 0.7782442775025045
     },
     {
       "clusterId": "3b2feca4aa78bb8b55161e45fd72d03e",
@@ -937,7 +922,18 @@
       "primaryUrl": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T21:58:26.000Z",
-      "weight": 0.9395099831734788
+      "weight": 0.8520983877128407
+    },
+    {
+      "clusterId": "3c73e46b7d24e138c65aab32576ccd99",
+      "topic": "inference-and-cost",
+      "signalIds": [
+        "8697c1bd375ce3b47351cee6e2b1e490"
+      ],
+      "primaryUrl": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T00:00:00.000Z",
+      "weight": 0.8592513458671676
     },
     {
       "clusterId": "3d67a8097eb9ed3c4617aea8ea1a85ca",
@@ -948,7 +944,18 @@
       "primaryUrl": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.56",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-17T01:54:14.000Z",
-      "weight": 0.9548680255791537
+      "weight": 0.8660275246104576
+    },
+    {
+      "clusterId": "3d9a93e8dc1ea4906f78761aa6fbb19e",
+      "topic": "inference-and-cost",
+      "signalIds": [
+        "ee7a81a58d50864ab5b0716fecf1bd6f"
+      ],
+      "primaryUrl": "https://huggingface.co/blog/smolswarm",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T00:00:00.000Z",
+      "weight": 0.8592513458671676
     },
     {
       "clusterId": "3edfaee5f913d9a2e12723f3ee49569b",
@@ -959,29 +966,7 @@
       "primaryUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T18:00:00.000Z",
-      "weight": 0.46211579176097217
-    },
-    {
-      "clusterId": "3f07e8ce06861949bb603e4bf0f17504",
-      "topic": "product-and-business",
-      "signalIds": [
-        "48bb2a1f876b858ced085c0b258876b9"
-      ],
-      "primaryUrl": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-16T02:20:04.000Z",
-      "weight": 0.8663842621643871
-    },
-    {
-      "clusterId": "40ef5e3ed20873468f3cbe2d3096b090",
-      "topic": "tool-and-protocol",
-      "signalIds": [
-        "f9762f187c060ce8c51de9ce4b35616a"
-      ],
-      "primaryUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-16T16:50:08.000Z",
-      "weight": 0.9198018977117598
+      "weight": 0.4191207418212806
     },
     {
       "clusterId": "42bf919bb8dab3645a6613a661202e19",
@@ -992,7 +977,18 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T14:00:00.000Z",
-      "weight": 0.8233967330245162
+      "weight": 0.746788263269214
+    },
+    {
+      "clusterId": "459823404baff6bdaafef2a279363d17",
+      "topic": "dev-tooling",
+      "signalIds": [
+        "8e53920d13d81735072551001f236537"
+      ],
+      "primaryUrl": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T20:17:50.000Z",
+      "weight": 0.934307212644827
     },
     {
       "clusterId": "47679332b32fd5d30b032c2a26c824d1",
@@ -1003,7 +999,7 @@
       "primaryUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T22:13:51.000Z",
-      "weight": 0.851838998425382
+      "weight": 0.7725842728114599
     },
     {
       "clusterId": "4d1ccf69c92084bd2a5c4e7c63b6141e",
@@ -1014,7 +1010,7 @@
       "primaryUrl": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-17T01:09:56.000Z",
-      "weight": 0.9519636639899383
+      "weight": 0.8633933835456165
     },
     {
       "clusterId": "4d4354c74aabd48580cde8029f4b1973",
@@ -1025,7 +1021,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T23:54:53.000Z",
-      "weight": 0.6373264339449916
+      "weight": 0.57802986294721
     },
     {
       "clusterId": "4e5b51ed911502d3c00b8e2ebf1ebd57",
@@ -1036,40 +1032,18 @@
       "primaryUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T15:47:52.000Z",
-      "weight": 0.8295269097095869
+      "weight": 0.7523480910127144
     },
     {
-      "clusterId": "4f2c40b9cda7d65862a044df736f9afb",
-      "topic": "model-capability",
-      "signalIds": [
-        "86625278e74fe800e68f7035733d328b"
-      ],
-      "primaryUrl": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T15:23:02.000Z",
-      "weight": 0.2523698287769849
-    },
-    {
-      "clusterId": "50c385e1a57378ef8e6e9560dffa2281",
-      "topic": "model-capability",
-      "signalIds": [
-        "6da70341a736b1ebade015ff135614f2"
-      ],
-      "primaryUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T18:00:00.000Z",
-      "weight": 0.2551085998931803
-    },
-    {
-      "clusterId": "517c8e8d5c7e38dcf881777253e5ffd6",
+      "clusterId": "4f56a5c2174624d76065d2b60beb26f5",
       "topic": "unclassified",
       "signalIds": [
-        "0a898e866c707598df947dee53658454"
+        "543b6781a2ddf9348f11bed4a8793448"
       ],
-      "primaryUrl": "https://simonwillison.net/2026/Dec/10/donate/",
+      "primaryUrl": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-10T01:39:20.000Z",
-      "weight": 0.4769450879700048
+      "publishedAtLatest": "2026-12-17T00:42:42.000Z",
+      "weight": 0.8617780289889712
     },
     {
       "clusterId": "5404711ff0a22a6b97182ce429bd1be3",
@@ -1080,7 +1054,7 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T17:00:00.000Z",
-      "weight": 0.4602130871328484
+      "weight": 0.41739506399458887
     },
     {
       "clusterId": "555aa6c20956c37f51a51cf797e1a7f4",
@@ -1091,7 +1065,7 @@
       "primaryUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T23:05:46.000Z",
-      "weight": 0.38714502425726827
+      "weight": 0.351125221539827
     },
     {
       "clusterId": "5597e9182e2f6789d3d05ba06b514f4a",
@@ -1102,7 +1076,7 @@
       "primaryUrl": "https://openai.com/index/is-insurance-the-answer",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T18:00:00.000Z",
-      "weight": 0.7581798451019772
+      "weight": 0.6876391259042911
     },
     {
       "clusterId": "56cd4a65e3da69ab98e4df6fbff0e21a",
@@ -1113,7 +1087,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/16/datasette/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T05:30:37.000Z",
-      "weight": 0.8778112784022669
+      "weight": 0.7961401032868065
     },
     {
       "clusterId": "57ae32d7c63b672441eae9a75e59dfb6",
@@ -1124,7 +1098,7 @@
       "primaryUrl": "https://latent.space/p/time-travel/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T15:00:00.000Z",
-      "weight": 0.4134004919173267
+      "weight": 0.37493789204090405
     },
     {
       "clusterId": "58435e33b02ecb7aa3ed9f9104d2f779",
@@ -1135,7 +1109,7 @@
       "primaryUrl": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T21:24:56.000Z",
-      "weight": 0.9373482055966122
+      "weight": 0.8501377409705682
     },
     {
       "clusterId": "5882fa303f30491bc7d8ec7ecb8f06b1",
@@ -1146,7 +1120,7 @@
       "primaryUrl": "https://machinelearning.apple.com/research/core-contextual-representations",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-05T00:00:00.000Z",
-      "weight": 0.2887223843574266
+      "weight": 0.26185978075141236
     },
     {
       "clusterId": "5a32d10e7a5c44820acfeb5269abcf92",
@@ -1157,7 +1131,7 @@
       "primaryUrl": "https://openai.com/index/vulnerability-response-with-ai",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T18:00:00.000Z",
-      "weight": 0.4185492082279642
+      "weight": 0.379607574051377
     },
     {
       "clusterId": "5a76a6c3a79d0f2a4d113039539eba25",
@@ -1168,7 +1142,18 @@
       "primaryUrl": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-17T08:45:17.000Z",
-      "weight": 0.982243093553389
+      "weight": 0.890855628305092
+    },
+    {
+      "clusterId": "5c9ae1320300417d97f3d6fd6f4f2f8b",
+      "topic": "dev-tooling",
+      "signalIds": [
+        "fc6e3b4c10a4ec6e160cd0228dd395b4"
+      ],
+      "primaryUrl": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.57",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T18:34:01.000Z",
+      "weight": 0.9276610274570494
     },
     {
       "clusterId": "5d3df1bd7dba69e680b460e2b0f0f86c",
@@ -1179,7 +1164,18 @@
       "primaryUrl": "https://latent.space/p/dyno/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-17T02:22:56.000Z",
-      "weight": 0.9567543604653193
+      "weight": 0.8677383557287804
+    },
+    {
+      "clusterId": "5dc4a2ba0b9140b34332227609b876cd",
+      "topic": "dev-tooling",
+      "signalIds": [
+        "97528fdac7e3f9efaecc02ceadbfa5dd"
+      ],
+      "primaryUrl": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T17:45:23.000Z",
+      "weight": 0.9245638771321516
     },
     {
       "clusterId": "5ef9ec392b675ed64295a779aa82a81e",
@@ -1190,40 +1186,18 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T15:24:37.000Z",
-      "weight": 0.9144088572125901
+      "weight": 0.8293326594671402
     },
     {
-      "clusterId": "60f9744a7c7c85c61a2a6de4bbfa5463",
-      "topic": "eval-and-benchmark",
-      "signalIds": [
-        "4cbdf18b8adf0c6195b258a10b8d646f"
-      ],
-      "primaryUrl": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-04T18:24:42.000Z",
-      "weight": 0.28214153660328917
-    },
-    {
-      "clusterId": "61ccd56cc7411c33c40f309505cc2fc1",
+      "clusterId": "603d2c28bc315114fcfd43747143496a",
       "topic": "unclassified",
       "signalIds": [
-        "2c49c0f2301b7902111653402aeaa2fd"
+        "648fe07775e1500430e70dedc6a88bdd"
       ],
-      "primaryUrl": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "primaryUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-09T05:52:48.000Z",
-      "weight": 0.439575669094958
-    },
-    {
-      "clusterId": "624d9c374f32bc0db8653c56781bf1db",
-      "topic": "model-capability",
-      "signalIds": [
-        "04660fb61b4ab31293484d137e95147e"
-      ],
-      "primaryUrl": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T23:41:53.000Z",
-      "weight": 0.261177122524636
+      "publishedAtLatest": "2026-12-17T17:00:00.000Z",
+      "weight": 0.9216830264312708
     },
     {
       "clusterId": "633346a966af200680c85e73d6a8bc82",
@@ -1234,7 +1208,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-13T23:45:15.000Z",
-      "weight": 0.7031994561330228
+      "weight": 0.6377740881342556
     },
     {
       "clusterId": "63971311c38e25399377143dce66bd4c",
@@ -1245,18 +1219,44 @@
       "primaryUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T00:00:00.000Z",
-      "weight": 0.8580796286022777
+      "weight": 0.7782442775025045
     },
     {
-      "clusterId": "68567eddc5c2c8fa9379964845cd66df",
-      "topic": "dev-tooling",
+      "clusterId": "656b786d3cd184ed21c868f81c746a45",
+      "topic": "unclassified",
       "signalIds": [
-        "16cde9156b0de388a9dc1677df8a0ded"
+        "1fe535af835746e711ed775526bd58b7"
       ],
-      "primaryUrl": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "primaryUrl": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-16T02:12:13.000Z",
-      "weight": 0.8659167123066809
+      "publishedAtLatest": "2026-12-18T00:27:27.000Z",
+      "weight": 0.9504828286374151
+    },
+    {
+      "clusterId": "658972320212b070613ead2b30f11698",
+      "topic": "model-capability",
+      "signalIds": [
+        "2f23103bd73b21fb5d55dd8b8ff1c88b",
+        "30d17c4767288a68b27d712a5837339d",
+        "4394a543e5e5066dbce44a900e2b899c",
+        "45260d365759c897797abba20db298a3",
+        "72d9461b53f32490dfc9c54e998cdd4c"
+      ],
+      "primaryUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+      "sourceDiversity": 2,
+      "publishedAtLatest": "2026-12-17T20:49:21.000Z",
+      "weight": 1.8726685359393311
+    },
+    {
+      "clusterId": "68e73bae09979b8c640c97fb21cc2836",
+      "topic": "tool-and-protocol",
+      "signalIds": [
+        "fddefb661f9c01cd98e0823da47b0c94"
+      ],
+      "primaryUrl": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T21:38:38.000Z",
+      "weight": 0.9395128397968698
     },
     {
       "clusterId": "6b1ca0a856df02d0d6211723e6462b72",
@@ -1267,7 +1267,7 @@
       "primaryUrl": "https://huggingface.co/blog/phonon-small",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T00:00:00.000Z",
-      "weight": 0.7771830254478671
+      "weight": 0.704874258711985
     },
     {
       "clusterId": "6b4abe0e0afd5e48aa2a02b3747b24c3",
@@ -1278,7 +1278,7 @@
       "primaryUrl": "https://openai.com/business/customer-stories/mixi-codex",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T00:00:00.000Z",
-      "weight": 0.7039130576123512
+      "weight": 0.6384212964459239
     },
     {
       "clusterId": "6f962e7874bb3524c3252e534b3c0ebb",
@@ -1289,7 +1289,18 @@
       "primaryUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T19:14:53.000Z",
-      "weight": 0.464501512181705
+      "weight": 0.42128449586375855
+    },
+    {
+      "clusterId": "713752117f86d59f081ef412f8ec8a35",
+      "topic": "unclassified",
+      "signalIds": [
+        "ea948811201e62ab1d5d41ea6d732621"
+      ],
+      "primaryUrl": "https://latent.space/p/langchain-agents/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T14:07:52.000Z",
+      "weight": 0.9108376724781334
     },
     {
       "clusterId": "71d9daf2cd588eb2500bb77defa7264c",
@@ -1300,7 +1311,7 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T16:00:00.000Z",
-      "weight": 0.5060243369352913
+      "weight": 0.4589440552718469
     },
     {
       "clusterId": "7260135fb212ea3cb3767c66f4787215",
@@ -1311,7 +1322,18 @@
       "primaryUrl": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T13:46:03.000Z",
-      "weight": 0.7450548573392495
+      "weight": 0.6757352812281605
+    },
+    {
+      "clusterId": "72b56206a3508ae3f8ef248a9a059487",
+      "topic": "unclassified",
+      "signalIds": [
+        "c8ebc6146fe3877b4d8f77ec6b38978f"
+      ],
+      "primaryUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T17:52:43.000Z",
+      "weight": 0.925030227992991
     },
     {
       "clusterId": "72c63f524a84c325777f8efe4c74d625",
@@ -1322,7 +1344,7 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/good-morning-qwen4.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-04T15:41:57.000Z",
-      "weight": 0.2790015699936062
+      "weight": 0.253043386678953
     },
     {
       "clusterId": "731f63808e9dd7db2dba3ab402c543b4",
@@ -1333,7 +1355,7 @@
       "primaryUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T04:30:34.000Z",
-      "weight": 0.5882889320083338
+      "weight": 0.5335547886147898
     },
     {
       "clusterId": "7618879ef8bf1e5da4a641f0f3f9da77",
@@ -1344,7 +1366,7 @@
       "primaryUrl": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T12:07:44.000Z",
-      "weight": 0.45105623185265126
+      "weight": 0.4090901585007479
     },
     {
       "clusterId": "76fdce3c11d449aaca6d026323539a7a",
@@ -1355,7 +1377,7 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T14:38:20.000Z",
-      "weight": 0.747738331257543
+      "weight": 0.6781690859137943
     },
     {
       "clusterId": "77a3cd42a89f96599ed4609ac1f9d7e2",
@@ -1366,7 +1388,7 @@
       "primaryUrl": "https://huggingface.co/blog/diffusersjs",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T00:00:00.000Z",
-      "weight": 0.7771830254478671
+      "weight": 0.704874258711985
     },
     {
       "clusterId": "77e3e716c273164534f69421e5781807",
@@ -1377,18 +1399,7 @@
       "primaryUrl": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T00:00:00.000Z",
-      "weight": 0.47369835991844716
-    },
-    {
-      "clusterId": "78521b417cf0ccdc3a801a56f451e158",
-      "topic": "unclassified",
-      "signalIds": [
-        "da0d3dc3064095bc8ed7ca56e6cd41c1"
-      ],
-      "primaryUrl": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-05T02:53:58.000Z",
-      "weight": 0.2921970393920546
+      "weight": 0.4296256729335838
     },
     {
       "clusterId": "78d12a4c6fa25d6911af57515bb4421b",
@@ -1399,7 +1410,7 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T17:00:00.000Z",
-      "weight": 0.5081164435588305
+      "weight": 0.4608415132156354
     },
     {
       "clusterId": "7926eebe89e6fd9ccf3a814a065ba310",
@@ -1410,18 +1421,7 @@
       "primaryUrl": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T14:29:50.000Z",
-      "weight": 0.5552428112145935
-    },
-    {
-      "clusterId": "796f450ea09986e0ff0e14064cfeb29d",
-      "topic": "eval-and-benchmark",
-      "signalIds": [
-        "4d5b332fae17d6873648ffca9a1170c8"
-      ],
-      "primaryUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-14T19:55:28.000Z",
-      "weight": 0.7642237703867741
+      "weight": 0.5035832643597777
     },
     {
       "clusterId": "7b294161c4672fd9a6f80790e99c484c",
@@ -1432,7 +1432,7 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T02:03:12.000Z",
-      "weight": 0.4326899932761863
+      "weight": 0.39243270668049895
     },
     {
       "clusterId": "7c7e3316c1ab792daa56ed626a8847c9",
@@ -1443,7 +1443,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T21:16:05.000Z",
-      "weight": 0.5709725500383144
+      "weight": 0.5178495152042477
     },
     {
       "clusterId": "7e3833920939b464126a469245dde625",
@@ -1454,7 +1454,7 @@
       "primaryUrl": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T12:02:51.000Z",
-      "weight": 0.8167902815887438
+      "weight": 0.7407964731682615
     },
     {
       "clusterId": "7ebf1af49335b3b322cc0f516fd0b041",
@@ -1465,7 +1465,18 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T22:58:14.000Z",
-      "weight": 0.8544427842974991
+      "weight": 0.7749458035916719
+    },
+    {
+      "clusterId": "808d655b5e66627bfc501c9fc175f8c8",
+      "topic": "safety-and-governance",
+      "signalIds": [
+        "9a74d8c7e094b46680d1ac03b9d3635c"
+      ],
+      "primaryUrl": "https://openai.com/index/global-post-election-report",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T17:00:00.000Z",
+      "weight": 0.9216830264312708
     },
     {
       "clusterId": "81065cb0185a8b6c479cc184c02b6abb",
@@ -1476,7 +1487,7 @@
       "primaryUrl": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T04:26:52.000Z",
-      "weight": 0.3957883805935288
+      "weight": 0.3589644038055414
     },
     {
       "clusterId": "816c0be8643db312cb3942022f120c45",
@@ -1487,7 +1498,18 @@
       "primaryUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T13:59:25.000Z",
-      "weight": 0.5018457994063755
+      "weight": 0.4551542870361119
+    },
+    {
+      "clusterId": "83ed9eb102dbc835bb8eeb959ad53643",
+      "topic": "unclassified",
+      "signalIds": [
+        "260720c5e043f76b627e33a9669f7c26"
+      ],
+      "primaryUrl": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T22:32:19.000Z",
+      "weight": 0.9429874730493689
     },
     {
       "clusterId": "84e76c5f3eb35e68de2e7f1b80c09122",
@@ -1498,7 +1520,7 @@
       "primaryUrl": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T00:00:00.000Z",
-      "weight": 0.42903981430113886
+      "weight": 0.38912213875125223
     },
     {
       "clusterId": "858a097fc6faf23cd70a0ab3b4a95807",
@@ -1509,18 +1531,7 @@
       "primaryUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T15:13:08.000Z",
-      "weight": 0.827548012045801
-    },
-    {
-      "clusterId": "86afb84e3e2158663b24644f77e30d36",
-      "topic": "dev-tooling",
-      "signalIds": [
-        "55606a5fb0a5a16d2aa5a7f754e3ccc7"
-      ],
-      "primaryUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-11T05:52:49.000Z",
-      "weight": 0.5358493568069259
+      "weight": 0.7505533091168746
     },
     {
       "clusterId": "86eb5e4248df7286bbe663e4c9433404",
@@ -1531,7 +1542,7 @@
       "primaryUrl": "https://huggingface.co/blog/tokenizers-v1-release",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T00:00:00.000Z",
-      "weight": 0.8580796286022777
+      "weight": 0.7782442775025045
     },
     {
       "clusterId": "8714569825502192f7935685108b4a00",
@@ -1542,7 +1553,18 @@
       "primaryUrl": "https://openai.com/policies/au-privacy-information",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T12:00:00.000Z",
-      "weight": 0.4977416964034505
+      "weight": 0.4514320279708199
+    },
+    {
+      "clusterId": "88e5146e3dfde9b1325361a2098784e3",
+      "topic": "unclassified",
+      "signalIds": [
+        "eae4f4856bb7f7a24ab237da6f25de2d"
+      ],
+      "primaryUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T00:00:00.000Z",
+      "weight": 0.8592513458671676
     },
     {
       "clusterId": "8908446bcf90b99c4553f2aa25caae4f",
@@ -1553,18 +1575,7 @@
       "primaryUrl": "https://huggingface.co/blog/recall-eval",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T00:00:00.000Z",
-      "weight": 0.42903981430113886
-    },
-    {
-      "clusterId": "8b9bfff75162ed3940d6ad2a781518c8",
-      "topic": "dev-tooling",
-      "signalIds": [
-        "b179f74fa9ef1ff5932705d566c8f193"
-      ],
-      "primaryUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-04T00:00:00.000Z",
-      "weight": 0.2615026959152204
+      "weight": 0.38912213875125223
     },
     {
       "clusterId": "8c58b52d8cc7314bb3497b6794e93ef6",
@@ -1575,7 +1586,7 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T22:30:00.000Z",
-      "weight": 0.4707757817982772
+      "weight": 0.426975010195813
     },
     {
       "clusterId": "91787e78b2fe8f0e2ec93c5f1275202a",
@@ -1586,29 +1597,7 @@
       "primaryUrl": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T04:44:23.000Z",
-      "weight": 0.4830529399473234
-    },
-    {
-      "clusterId": "9925fcc758bbda236c4f094c542cbb4c",
-      "topic": "dev-tooling",
-      "signalIds": [
-        "9e126c4907bde04b56e12050eec8ec1d"
-      ],
-      "primaryUrl": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-16T19:42:21.000Z",
-      "weight": 0.9307593223835976
-    },
-    {
-      "clusterId": "992e32361eaea2ed22581c541854f5e1",
-      "topic": "model-capability",
-      "signalIds": [
-        "a3e5bd1a9af1e4766b57c11d786f33cb"
-      ],
-      "primaryUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T14:00:00.000Z",
-      "weight": 0.25093296509606056
+      "weight": 0.43810990695248336
     },
     {
       "clusterId": "9b59a1f72a1d26466b4f756d5a00d137",
@@ -1619,7 +1608,7 @@
       "primaryUrl": "https://openai.com/index/the-judgement-bubble",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T18:00:00.000Z",
-      "weight": 0.8370984164559284
+      "weight": 0.7592151481027541
     },
     {
       "clusterId": "9ba1e96d3ec70c2845dc61e70925dd8c",
@@ -1630,7 +1619,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T23:29:13.000Z",
-      "weight": 0.5218994630423927
+      "weight": 0.4733421666308205
     },
     {
       "clusterId": "9bf8bfce1a312509bba5732adc80c6f2",
@@ -1641,7 +1630,7 @@
       "primaryUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T08:00:00.000Z",
-      "weight": 0.401631782386296
+      "weight": 0.3642641380665406
     },
     {
       "clusterId": "9d3610619b7a4c0eea6470a3de5b3d2a",
@@ -1652,7 +1641,7 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T00:30:44.000Z",
-      "weight": 0.5786664109497165
+      "weight": 0.5248275426816652
     },
     {
       "clusterId": "9e94fe0ae0f29447ec832e421de3699a",
@@ -1663,29 +1652,18 @@
       "primaryUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T07:03:53.000Z",
-      "weight": 0.8001698719044954
+      "weight": 0.7257224190882424
     },
     {
-      "clusterId": "9ebe7ed8a2aa53fc4efbaa1564408d98",
-      "topic": "unclassified",
+      "clusterId": "a0b7f0e178dd42d78c9552003257c19f",
+      "topic": "dev-tooling",
       "signalIds": [
-        "809c6546df9007246d3c4fc0e7147030"
+        "7d036e81dfff19cb38a9590f10215b9e"
       ],
-      "primaryUrl": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "primaryUrl": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-04T19:48:56.000Z",
-      "weight": 0.2837805191404196
-    },
-    {
-      "clusterId": "a33885be715aaecca29e122bfc8a7807",
-      "topic": "unclassified",
-      "signalIds": [
-        "0bd1f582f0fd6c3a59a4e05905160434"
-      ],
-      "primaryUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-15T18:00:53.000Z",
-      "weight": 0.8371492650861881
+      "publishedAtLatest": "2026-12-18T00:46:43.000Z",
+      "weight": 0.9517429242819199
     },
     {
       "clusterId": "a3decac8ef012c876abc7c05183efdcc",
@@ -1696,7 +1674,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T15:58:40.000Z",
-      "weight": 0.8301431930664751
+      "weight": 0.7529070356372356
     },
     {
       "clusterId": "a3fb195e4da5d8ed33a4a47783aafc42",
@@ -1707,7 +1685,7 @@
       "primaryUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T16:12:03.000Z",
-      "weight": 0.41545376257585215
+      "weight": 0.3768001273007763
     },
     {
       "clusterId": "a519bddc5c9b63f51c15f02e5b63e45e",
@@ -1718,7 +1696,18 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T08:30:19.000Z",
-      "weight": 0.5416843737338162
+      "weight": 0.49128629793665207
+    },
+    {
+      "clusterId": "a6019263aafe9bf8c21fd40665bf1f1f",
+      "topic": "unclassified",
+      "signalIds": [
+        "f593aaeb8348570e64ea68a6d61fde26"
+      ],
+      "primaryUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T22:51:58.000Z",
+      "weight": 0.9442625219901359
     },
     {
       "clusterId": "a60e90de17ff8c5d255fa416c6476f9e",
@@ -1729,7 +1718,7 @@
       "primaryUrl": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T00:00:00.000Z",
-      "weight": 0.7039130576123512
+      "weight": 0.6384212964459239
     },
     {
       "clusterId": "a737d3ecacc6aa79c082d042ab9806fe",
@@ -1740,7 +1729,7 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T15:00:00.000Z",
-      "weight": 0.8268009838346535
+      "weight": 0.7498757840818081
     },
     {
       "clusterId": "a7d539db033a681ae7aee906b0b7b9eb",
@@ -1751,7 +1740,7 @@
       "primaryUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T17:00:00.000Z",
-      "weight": 0.5081164435588305
+      "weight": 0.4608415132156354
     },
     {
       "clusterId": "ab81811314bdb5f5412ae91594a3018a",
@@ -1762,7 +1751,7 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T18:00:00.000Z",
-      "weight": 0.8370984164559284
+      "weight": 0.7592151481027541
     },
     {
       "clusterId": "ada3fb92a52e806490ca9abb3c34cc30",
@@ -1773,7 +1762,7 @@
       "primaryUrl": "https://www.interconnects.ai/p/rsis-human-factors",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T22:01:39.000Z",
-      "weight": 0.38544187579925965
+      "weight": 0.34958053326498534
     },
     {
       "clusterId": "ade85a35c1db0110c9731aed424c789f",
@@ -1784,7 +1773,18 @@
       "primaryUrl": "https://huggingface.co/blog/harness-adapters-for-all",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T00:00:00.000Z",
-      "weight": 0.3519565288061756
+      "weight": 0.31921064822296197
+    },
+    {
+      "clusterId": "b34ca5ea386e36a1e49351d1b3526054",
+      "topic": "dev-tooling",
+      "signalIds": [
+        "e988c9a1d4625eb71654b0c46fbde64e"
+      ],
+      "primaryUrl": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-18T00:58:37.000Z",
+      "weight": 0.9525220530683575
     },
     {
       "clusterId": "b7ca82042c2937d0b02bd74ed7518c4d",
@@ -1795,7 +1795,7 @@
       "primaryUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T00:00:00.000Z",
-      "weight": 0.5230053918304409
+      "weight": 0.4743452002910249
     },
     {
       "clusterId": "b7d5e34a47b16a0d445e12f35378f132",
@@ -1807,7 +1807,7 @@
       "primaryUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
       "sourceDiversity": 2,
       "publishedAtLatest": "2026-12-11T22:30:41.000Z",
-      "weight": 1.1478181458869687
+      "weight": 1.0410256506207156
     },
     {
       "clusterId": "b7ecc3a8267b55c2630a8cbcdb39fc91",
@@ -1818,18 +1818,29 @@
       "primaryUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T19:45:09.000Z",
-      "weight": 0.9309385488595031
+      "weight": 0.8443244358761028
     },
     {
-      "clusterId": "b9da60ec0fe49f0e9db6f002cc8477aa",
+      "clusterId": "b99cd391419b23c25e5154e96c35f6f1",
       "topic": "model-capability",
       "signalIds": [
-        "ca25f8a028241025358ae4eaa520cc00"
+        "914822719820053fe89fb8f5ac9cc1d3"
       ],
-      "primaryUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "primaryUrl": "https://github.com/google/adk-python/releases/tag/v2.17.1",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T17:43:50.000Z",
-      "weight": 0.2548251546760719
+      "publishedAtLatest": "2026-12-17T23:22:02.000Z",
+      "weight": 0.946216825439937
+    },
+    {
+      "clusterId": "b9cc7b3aaecf046cb855caa4c7ae194b",
+      "topic": "product-and-business",
+      "signalIds": [
+        "5ee932d30ac3b35c5c55b906e06b930b"
+      ],
+      "primaryUrl": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T16:46:51.000Z",
+      "weight": 0.92084996710675
     },
     {
       "clusterId": "ba2a4d3fc2e384ef079adccad4ec474a",
@@ -1840,29 +1851,7 @@
       "primaryUrl": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T01:57:00.000Z",
-      "weight": 0.5821093155962753
-    },
-    {
-      "clusterId": "bbe8f3b8e034bd7fb933d35247a8c8a6",
-      "topic": "dev-tooling",
-      "signalIds": [
-        "47fb563d97e0264848a236997aac5ecb"
-      ],
-      "primaryUrl": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-16T11:50:25.000Z",
-      "weight": 0.9010388912464748
-    },
-    {
-      "clusterId": "bceb3d59e7b5ea7e28624839d214c780",
-      "topic": "unclassified",
-      "signalIds": [
-        "af1aa8e7d3e1760a66f051216a22402b"
-      ],
-      "primaryUrl": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-09T04:01:29.000Z",
-      "weight": 0.43622371823777295
+      "weight": 0.5279501209947475
     },
     {
       "clusterId": "be8cc35ed01449f2ee70e5454a68ee68",
@@ -1873,7 +1862,18 @@
       "primaryUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T00:00:00.000Z",
-      "weight": 0.8580796286022777
+      "weight": 0.7782442775025045
+    },
+    {
+      "clusterId": "c07b911cba567828387e4abdff938b4a",
+      "topic": "unclassified",
+      "signalIds": [
+        "40f6eb58b2dd98ccdde0fde755999114"
+      ],
+      "primaryUrl": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T21:14:21.000Z",
+      "weight": 0.9379453186778888
     },
     {
       "clusterId": "c31eced7be663f75e7c7bd19c32fb4ed",
@@ -1884,7 +1884,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T23:17:18.000Z",
-      "weight": 0.5214719704020708
+      "weight": 0.47295444771766215
     },
     {
       "clusterId": "c44c5bca296ad0522cd01646ea780494",
@@ -1895,7 +1895,7 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T17:00:00.000Z",
-      "weight": 0.5081164435588305
+      "weight": 0.4608415132156354
     },
     {
       "clusterId": "c463429d7d49d0c18b714b1c94ca5fa8",
@@ -1907,7 +1907,7 @@
       "primaryUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "sourceDiversity": 2,
       "publishedAtLatest": "2026-12-15T17:53:30.000Z",
-      "weight": 1.6734486845196748
+      "weight": 1.5177517552105582
     },
     {
       "clusterId": "c4982361484e00f124c93e7f3081a779",
@@ -1918,18 +1918,51 @@
       "primaryUrl": "https://openai.com/business/customer-stories/perfectted",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-17T00:00:00.000Z",
-      "weight": 0.9473967198368943
+      "weight": 0.8592513458671676
     },
     {
-      "clusterId": "c9afebd66acedda586361f0344c3538d",
+      "clusterId": "c6e0f9430ee576cb6acb24e916b57365",
       "topic": "unclassified",
       "signalIds": [
-        "7ebd966c6af7f161f46e0d6dad8a2edb"
+        "68ba126187eabb5e3ff9fd9afc8c35e3"
       ],
-      "primaryUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "primaryUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T17:00:00.000Z",
-      "weight": 0.25405822177941517
+      "publishedAtLatest": "2026-12-17T14:00:00.000Z",
+      "weight": 0.9103450897248184
+    },
+    {
+      "clusterId": "c885b880881b061091cd008d1f0322d5",
+      "topic": "unclassified",
+      "signalIds": [
+        "00d0bbf95972ebcda94f21dc13201972"
+      ],
+      "primaryUrl": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T01:02:01.000Z",
+      "weight": 0.8629234918198008
+    },
+    {
+      "clusterId": "c94cfe1fa443d401a64bcddbbd2525b5",
+      "topic": "dev-tooling",
+      "signalIds": [
+        "bb04cd2c1b825e51e26d3477923ddb43"
+      ],
+      "primaryUrl": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T15:00:00.000Z",
+      "weight": 0.9141088197530112
+    },
+    {
+      "clusterId": "c9899e45636371a3f88d3861020a4540",
+      "topic": "dev-tooling",
+      "signalIds": [
+        "115512fe91bab4e50ca91ee899c4acd2"
+      ],
+      "primaryUrl": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-18T07:10:13.000Z",
+      "weight": 0.9771754198202909
     },
     {
       "clusterId": "c9dc19d2856cc4d329e6f5e97ff330d4",
@@ -1940,18 +1973,7 @@
       "primaryUrl": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-12T12:21:28.000Z",
-      "weight": 0.6076502434167591
-    },
-    {
-      "clusterId": "cbd246d4684682b546d5f79d4180d5af",
-      "topic": "unclassified",
-      "signalIds": [
-        "89c5496185d9fdb4b8b91bfa89783592"
-      ],
-      "primaryUrl": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-16T16:11:41.000Z",
-      "weight": 0.9173731547013547
+      "weight": 0.5511147321285345
     },
     {
       "clusterId": "cbe7cea01db262d5cc3728ed2a86d8c1",
@@ -1962,7 +1984,7 @@
       "primaryUrl": "https://openai.com/index/millennium-expands-openai-access",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T05:00:00.000Z",
-      "weight": 0.3966911730906826
+      "weight": 0.3597832008859786
     },
     {
       "clusterId": "cc69d474c004a4467f0d83056d48cf05",
@@ -1973,7 +1995,7 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-13T15:48:19.000Z",
-      "weight": 0.6805113102587281
+      "weight": 0.6171968373695764
     },
     {
       "clusterId": "cf76e00f0fe6eb9edc9ee5c6d636200c",
@@ -1984,7 +2006,18 @@
       "primaryUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T23:15:14.000Z",
-      "weight": 0.9444847741033159
+      "weight": 0.8566103262834179
+    },
+    {
+      "clusterId": "cfc0a044cd52e6c0967f9ca1bad6da03",
+      "topic": "context-and-memory",
+      "signalIds": [
+        "64bfa3762a49c6a7d116511bbfb3703f"
+      ],
+      "primaryUrl": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-17T00:00:00.000Z",
+      "weight": 0.8592513458671676
     },
     {
       "clusterId": "d0dcf06115209e30c40314ff2977f2e5",
@@ -1995,7 +2028,7 @@
       "primaryUrl": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T14:02:45.000Z",
-      "weight": 0.3729554732905677
+      "weight": 0.3382558601518255
     },
     {
       "clusterId": "d171752e0b3c9f54e1ad551704598e84",
@@ -2006,7 +2039,7 @@
       "primaryUrl": "https://latent.space/p/harbor/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T21:51:03.000Z",
-      "weight": 0.8505045036167828
+      "weight": 0.7713739388126901
     },
     {
       "clusterId": "d22a3425dc46bc31494454ca87dfe757",
@@ -2017,7 +2050,7 @@
       "primaryUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T14:20:38.000Z",
-      "weight": 0.4122829164267951
+      "weight": 0.3739242952822909
     },
     {
       "clusterId": "d39b6d7fa99783a455d634d72b2cd80b",
@@ -2028,18 +2061,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T22:17:40.000Z",
-      "weight": 0.9407533752950282
-    },
-    {
-      "clusterId": "d408f0a02fc89e3730d74ec4a7d14942",
-      "topic": "agent-framework",
-      "signalIds": [
-        "e10e197f3c77be658b5c6b2ac2bd7a4b"
-      ],
-      "primaryUrl": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-11T15:17:19.000Z",
-      "weight": 0.5570587378062931
+      "weight": 0.8532260951784798
     },
     {
       "clusterId": "d79fb8d151a9846c0e120a65d2db40c8",
@@ -2050,18 +2072,7 @@
       "primaryUrl": "https://huggingface.co/blog/hf-s3ream",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T00:00:00.000Z",
-      "weight": 0.5230053918304409
-    },
-    {
-      "clusterId": "d7cd74992b6a251d3f9d3d3d47c2118f",
-      "topic": "context-and-memory",
-      "signalIds": [
-        "864d8c7f740482911eb4c2cf90882872"
-      ],
-      "primaryUrl": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-16T14:49:35.000Z",
-      "weight": 0.9122086489052809
+      "weight": 0.4743452002910249
     },
     {
       "clusterId": "d94d67993ca1751e83dc6c0f7328fc69",
@@ -2072,7 +2083,7 @@
       "primaryUrl": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T00:00:00.000Z",
-      "weight": 0.7039130576123512
+      "weight": 0.6384212964459239
     },
     {
       "clusterId": "db4ea00d8ca07b218bb6c472700b52e5",
@@ -2083,7 +2094,7 @@
       "primaryUrl": "https://machinelearning.apple.com/research/astra-bench",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T00:00:00.000Z",
-      "weight": 0.47369835991844716
+      "weight": 0.4296256729335838
     },
     {
       "clusterId": "dd508f11b57258a6e7f7f5dabd72c70a",
@@ -2094,7 +2105,7 @@
       "primaryUrl": "https://sebastianraschka.com/blog/2026/learning-to-code-with-agents.html",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T17:55:52.000Z",
-      "weight": 0.46198446463152915
+      "weight": 0.4190016333101785
     },
     {
       "clusterId": "dd6313b2af6fb1f53d8fba848dbc40db",
@@ -2105,18 +2116,7 @@
       "primaryUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T17:00:57.000Z",
-      "weight": 0.7551074601640363
-    },
-    {
-      "clusterId": "dee9637ceaa59deea7f4d4c51c32184b",
-      "topic": "model-capability",
-      "signalIds": [
-        "534d8ca5663fa2350a1357453adec62c"
-      ],
-      "primaryUrl": "https://huggingface.co/blog/qwen4",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-04T00:00:00.000Z",
-      "weight": 0.2615026959152204
+      "weight": 0.6848525943091613
     },
     {
       "clusterId": "df6c4ae79b88c22a1b344f8df4fccc84",
@@ -2127,7 +2127,7 @@
       "primaryUrl": "https://huggingface.co/blog/color-speech",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T00:00:00.000Z",
-      "weight": 0.47369835991844716
+      "weight": 0.4296256729335838
     },
     {
       "clusterId": "dfdad42dc9737b56be6889ea0587026d",
@@ -2138,7 +2138,7 @@
       "primaryUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T23:26:08.000Z",
-      "weight": 0.5761015639212546
+      "weight": 0.5225013278922276
     },
     {
       "clusterId": "e0717352a552bc107c4aa8af20d32741",
@@ -2149,7 +2149,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T23:01:10.000Z",
-      "weight": 0.7740451660132472
+      "weight": 0.7020283443385393
     },
     {
       "clusterId": "e09fcaa7aa3c58d961cae609bcd76e91",
@@ -2160,18 +2160,18 @@
       "primaryUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T00:00:00.000Z",
-      "weight": 0.47369835991844716
+      "weight": 0.4296256729335838
     },
     {
-      "clusterId": "e0aec114f3247469eb5cd575276222f5",
-      "topic": "safety-and-governance",
+      "clusterId": "e0ce4ff5d6c8949e05300bec7c5c6f97",
+      "topic": "tool-and-protocol",
       "signalIds": [
-        "af6d8d7dbff5c83f66ea41961a50ac3b"
+        "f82d7b1ac511eda6c91bef655cea1b5c"
       ],
-      "primaryUrl": "https://openai.com/business/customer-stories/intuit",
+      "primaryUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
       "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T14:00:00.000Z",
-      "weight": 0.25093296509606056
+      "publishedAtLatest": "2026-12-17T18:35:15.000Z",
+      "weight": 0.927739705423457
     },
     {
       "clusterId": "e0e6e3952e5d98fc8967512478625774",
@@ -2182,7 +2182,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-11T23:52:35.000Z",
-      "weight": 0.5771503445854667
+      "weight": 0.5234525304648932
     },
     {
       "clusterId": "e2a3f7f396d8c9aa92e7e27963d96200",
@@ -2193,7 +2193,7 @@
       "primaryUrl": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T22:27:05.000Z",
-      "weight": 0.8526145118417408
+      "weight": 0.773287632800778
     },
     {
       "clusterId": "e30801e66e60b0f731fce5a8749bb333",
@@ -2204,7 +2204,7 @@
       "primaryUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-08T17:00:00.000Z",
-      "weight": 0.41682588362016804
+      "weight": 0.3780445868068468
     },
     {
       "clusterId": "e30a3422d8828dc16ecec4ef49261dde",
@@ -2215,18 +2215,7 @@
       "primaryUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-07T18:00:00.000Z",
-      "weight": 0.3790899225509886
-    },
-    {
-      "clusterId": "e30f3e4e337d82013bf51a5486b4c38d",
-      "topic": "model-capability",
-      "signalIds": [
-        "bb95f55dbc410efa11b7e671c837ff19"
-      ],
-      "primaryUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-03T16:00:33.000Z",
-      "weight": 0.25302173770308256
+      "weight": 0.34381956295214555
     },
     {
       "clusterId": "e33daecdd20064a15232e84542adf190",
@@ -2237,7 +2226,7 @@
       "primaryUrl": "https://openai.com/index/meet-skydive",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T18:00:00.000Z",
-      "weight": 0.7581798451019772
+      "weight": 0.6876391259042911
     },
     {
       "clusterId": "e46bfea4e8054ddd6b01c59183028cdc",
@@ -2248,7 +2237,7 @@
       "primaryUrl": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-16T05:10:37.000Z",
-      "weight": 0.8766048613297386
+      "weight": 0.7950459307278963
     },
     {
       "clusterId": "e511eb49948eaa9d000b72cfeab1b750",
@@ -2259,7 +2248,18 @@
       "primaryUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-05T09:00:00.000Z",
-      "weight": 0.2996450187922489
+      "weight": 0.27176617808425524
+    },
+    {
+      "clusterId": "eadbabdeb44df575fea3752ecb889275",
+      "topic": "context-and-memory",
+      "signalIds": [
+        "3451be88e8cdbd5c32562cb40af8f440"
+      ],
+      "primaryUrl": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-18T07:16:33.000Z",
+      "weight": 0.9776010813312145
     },
     {
       "clusterId": "ef63f61a55cbacf25b07d8b74662d063",
@@ -2270,7 +2270,7 @@
       "primaryUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T08:00:00.000Z",
-      "weight": 0.803263564772592
+      "weight": 0.7285282761330812
     },
     {
       "clusterId": "ef82118acda7ecaf956f0afef32b0fbb",
@@ -2281,7 +2281,7 @@
       "primaryUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-15T20:07:02.000Z",
-      "weight": 0.8444428345424102
+      "weight": 0.7658762447619311
     },
     {
       "clusterId": "f24ec2e1aa02505fe62aadd65e448b80",
@@ -2292,7 +2292,7 @@
       "primaryUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-09T16:00:00.000Z",
-      "weight": 0.45831821665574574
+      "weight": 0.4156764914329541
     },
     {
       "clusterId": "f2720e8c608b75804f39e28fbef0479d",
@@ -2303,7 +2303,7 @@
       "primaryUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-10T08:00:00.000Z",
-      "weight": 0.4895946266913754
+      "weight": 0.4440429580401373
     },
     {
       "clusterId": "f798fc842f6ea318a302b88fbf92097b",
@@ -2314,7 +2314,18 @@
       "primaryUrl": "https://latent.space/p/aisys/",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-06T21:52:58.000Z",
-      "weight": 0.3488954383568498
+      "weight": 0.316434360282196
+    },
+    {
+      "clusterId": "f94802dc20e2e04a0576e47990e996ba",
+      "topic": "dev-tooling",
+      "signalIds": [
+        "93ef53bda453bce04b5c4ff409d96b55"
+      ],
+      "primaryUrl": "https://github.com/google/adk-python/releases/tag/v1.40.0",
+      "sourceDiversity": 1,
+      "publishedAtLatest": "2026-12-18T01:52:40.000Z",
+      "weight": 0.9560689044684211
     },
     {
       "clusterId": "fe6365825c182769234df51a455df88e",
@@ -2325,18 +2336,7 @@
       "primaryUrl": "https://openai.com/index/preserving-human-understanding",
       "sourceDiversity": 1,
       "publishedAtLatest": "2026-12-14T12:00:00.000Z",
-      "weight": 0.7396413183208641
-    },
-    {
-      "clusterId": "ffd9900df359220c49b0ef5b6ceb712c",
-      "topic": "model-capability",
-      "signalIds": [
-        "3913a058f95a4efad9a352e5a70b8e5b"
-      ],
-      "primaryUrl": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "sourceDiversity": 1,
-      "publishedAtLatest": "2026-12-09T22:49:53.000Z",
-      "weight": 0.47141989940129897
+      "weight": 0.6708254154981496
     }
   ]
 }
