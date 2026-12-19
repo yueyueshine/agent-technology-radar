@@ -1,88 +1,76 @@
-# Agent Technology Radar — 日报 — 2026-12-18
+# Agent Technology Radar — 日报 — 2026-12-19
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 192 signal · 未归类 103 / 192（53.6%）
+窗口 336h · 输入 199 signal · 未归类 109 / 199（54.8%）
 
-## 今日新增 21 条信号
+## 今日新增 13 条信号
 
 ### 已确立（adopt）
 
 #### model-capability —— 模型能力与发布
 
-- **v2.17.1** — github:google-adk-python · https://github.com/google/adk-python/releases/tag/v2.17.1
-- **Release v0.74.1** — github:gemini-cli · https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1
-- **Release v0.30.6** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6
-- **Introducing EmbeddingGemma for Biomedicine** — rss:google-ai · https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
-
-#### context-and-memory —— 上下文与记忆
-
-- **v2.9.0** — github:mcp-servers · https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0
-- **Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search** — rss:apple-ml · https://machinelearning.apple.com/research/relevance-gated-personalization
+- **[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod** — rss:latent-space · https://latent.space/p/ainews-gpt-live-1-2/
+- **Mistral 5 Architecture Notes** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+- **Qodo reviews code 1.5x as fast with 50% fewer tokens** — rss:openai-news · https://openai.com/business/customer-stories/qodo
+- **Introducing Gemini Helium** — rss:google-deepmind · https://deepmind.google/blog/introducing-gemini-helium/
 
 #### inference-and-cost —— 推理与成本
 
-- **Adding segmentation and text-free pointing to vLLM for Molmo 3** — rss:huggingface-blog · https://huggingface.co/blog/allenai/molmo3-vllm
-- **Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation** — rss:apple-ml · https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding
-- **SmolSwarm: learning to collaborate through self-distillation** — rss:huggingface-blog · https://huggingface.co/blog/smolswarm
-
-#### product-and-business —— 产品与商业
-
-- **Secret risk assessments now show enterprise public leaks** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/
-
-#### safety-and-governance —— 安全与治理
-
-- **Global post-election report** — rss:openai-news · https://openai.com/index/global-post-election-report
+- **From better models to faster inference with Etched** — rss:openai-news · https://openai.com/index/faster-inference-with-etched
 
 ### 试用中（trial）
 
 #### dev-tooling —— 开发者工具与实践
 
-- **llm-openai-via-codex 0.1a1** — rss:simon-willison · https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
-- **v1.40.0** — github:google-adk-python · https://github.com/google/adk-python/releases/tag/v1.40.0
-- **Corrected VS Code agent counts in Copilot usage metrics** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/
-- **GitHub Copilot app versions now available in the usage metrics API** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/
-- **Rerun checks and manage reviews from pull request Overview** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/
-- 还有 3 条
+- **GitHub Copilot models deprecated on December 18, 2026** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
+- **Gemini Helium in GitHub Copilot** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/
+- **Separate policy for Copilot in GitHub Mobile** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/
+- **Staying in the loop: Measuring human oversight of agent-mediated AI research** — rss:openai-news · https://openai.com/index/human-oversight-of-ai-research
+- **How a small wealth firm puts ChatGPT, Codex, and dots to work** — rss:openai-news · https://openai.com/business/customer-stories/abundance-wealth-counselors
 
 ### 待观察（assess）
 
 #### tool-and-protocol —— 工具与协议
 
-- **List GitHub Code Quality findings with the GitHub MCP server** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/
-- **v2.1.352** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.352
+- **v2.1.353** — github:anthropic-claude-code · https://github.com/anthropics/claude-code/releases/tag/v2.1.353
 
-## 未归类（16）—— 未归入扇区，非主题
+#### product-and-business —— 产品与商业
 
-- **Quoting Hang Xu** — rss:simon-willison · https://simonwillison.net/2026/Dec/18/hang-xu/
-- **Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters** — rss:huggingface-blog · https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts
-- **[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads** — rss:latent-space · https://latent.space/p/ainews-claude-conjectures/
-- **Quoting Gilad Edelman** — rss:simon-willison · https://simonwillison.net/2026/Dec/18/gilad-edelman/
-- **langchain-openai==1.8.11** — github:langchain · https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11
-- 还有 11 条
+- **The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology** — rss:latent-space · https://latent.space/p/databricks-unity-ontology/
+- **Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes** — rss:latent-space · https://latent.space/p/atlassian/
+
+## 未归类（14）—— 未归入扇区，非主题
+
+- **Search open data portals and import data into Datasette (Datasette Advent Day 18)** — rss:simon-willison · https://simonwillison.net/2026/Dec/18/search-open-data-portals/
+- **datasette-import-from-url 0.1a1** — rss:simon-willison · https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
+- **datasette-open-data-search 0.1a0** — rss:simon-willison · https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
+- **GitHub Apps now trust Actions workflows as credentials** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
+- **ijson-pyodide 3.6.0.post1** — rss:simon-willison · https://simonwillison.net/2026/Dec/18/ijson-pyodide/
+- 还有 9 条
 
 ## 当前雷达
 
 | 扇区 | 环 | 源 | 事件（近/远） | 动量 |
 | --- | --- | --- | --- | --- |
-| model-capability | 已确立 | 12 | 18 / 8 | +0.38 |
+| model-capability | 已确立 | 11 | 16 / 10 | +0.23 |
 | agent-framework | 沉寂 | 1 | 0 / 1 | -1.00 |
-| tool-and-protocol | 待观察 | 2 | 3 / 0 | +1.00 |
+| tool-and-protocol | 待观察 | 2 | 4 / 0 | +1.00 |
 | context-and-memory | 已确立 | 4 | 3 / 2 | +0.20 |
-| inference-and-cost | 已确立 | 4 | 5 / 4 | +0.11 |
-| dev-tooling | 试用中 | 9 | 21 / 5 | +0.62 |
-| product-and-business | 已确立 | 3 | 2 / 2 | +0.00 |
+| inference-and-cost | 已确立 | 5 | 6 / 3 | +0.33 |
+| dev-tooling | 试用中 | 8 | 22 / 4 | +0.69 |
+| product-and-business | 待观察 | 2 | 3 / 2 | +0.20 |
 | safety-and-governance | 已确立 | 3 | 2 / 2 | +0.00 |
-| eval-and-benchmark | 已确立 | 4 | 2 / 2 | +0.00 |
+| eval-and-benchmark | 沉寂 | 4 | 1 / 3 | -0.50 |
 
 > 动量 = 窗口后半段 vs 前半段的事件数对比，未含时间衰减。
 
 ## 健康指标
 
-未归类 103 / 192（53.6%）
+未归类 109 / 199（54.8%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-18T12:45:59.000Z · src 2026-12-18T12:45:59.268Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-19T12:08:52.000Z · src 2026-12-19T12:08:52.676Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*
