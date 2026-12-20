@@ -1,15 +1,14 @@
-# Agent Technology Radar — 周报 — 2026-12-19
+# Agent Technology Radar — 周报 — 2026-12-20
 
 > 生态注意力视角。环 = 生态注意力的成熟度，不是「该不该用」。
 
-窗口 336h · 输入 199 signal · 未归类 109 / 199（54.8%）
+窗口 336h · 输入 200 signal · 未归类 111 / 200（55.5%）
 
 ## 环的移动
 
-对比基线：2026-12-18T12:45:59.268Z
+对比基线：2026-12-19T12:08:52.676Z
 
-- product-and-business：已确立 → 待观察（动量 +0.20，源 2）
-- eval-and-benchmark：已确立 → 沉寂（动量 -0.50，源 4）
+本周无环变动。
 
 ## 扇区全貌
 
@@ -17,16 +16,16 @@
 
 #### model-capability —— 模型能力与发布
 
-11 个独立源 · 26 个事件（近 16 / 远 10）· 动量 +0.23
+11 个独立源 · 27 个事件（近 17 / 远 10）· 动量 +0.26
 
-覆盖广（11 个独立源）、动量温和为正（+0.23）—— 生态已收敛且仍在缓升。
+覆盖广（11 个独立源）、动量温和为正（+0.26）—— 生态已收敛且仍在缓升。
 
 - **Release v0.30.5** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5
 - **Advancing frontier cyber defense with Gemini Titanium** — rss:google-ai · https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 - **How Gemini 4 is helping scientists accelerate their research** — rss:google-deepmind · https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
+- **Qwen Code Desktop v0.30.8** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.8
 - **[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod** — rss:latent-space · https://latent.space/p/ainews-gpt-live-1-2/
-- **Mistral 5 Architecture Notes** — rss:sebastian-raschka · https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
-- 还有 21 条
+- 还有 22 条
 
 #### context-and-memory —— 上下文与记忆
 
@@ -68,16 +67,16 @@
 
 #### dev-tooling —— 开发者工具与实践
 
-8 个独立源 · 26 个事件（近 22 / 远 4）· 动量 +0.69
+7 个独立源 · 24 个事件（近 20 / 远 4）· 动量 +0.67
 
-覆盖达标（8 个独立源）且动量急升（+0.69）—— 共识形成前的活跃试验期。
+覆盖达标（7 个独立源）且动量急升（+0.67）—— 共识形成前的活跃试验期。
 
+- **SDK TypeScript Release v0.1.58** — github:qwen-code · https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58
 - **GitHub Copilot models deprecated on December 18, 2026** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
 - **Gemini Helium in GitHub Copilot** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/
 - **Separate policy for Copilot in GitHub Mobile** — rss:github-copilot-changelog · https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/
 - **Staying in the loop: Measuring human oversight of agent-mediated AI research** — rss:openai-news · https://openai.com/index/human-oversight-of-ai-research
-- **llm-openai-via-codex 0.1a1** — rss:simon-willison · https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
-- 还有 21 条
+- 还有 19 条
 
 ### 待观察（assess）
 
@@ -127,10 +126,10 @@
 
 ## 健康指标
 
-未归类 109 / 199（54.8%）
+未归类 111 / 200（55.5%）
 
 ---
 
-<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-19T12:08:52.000Z · src 2026-12-19T12:08:52.676Z -->
+<!-- digest v1 · radar v1 · taxonomy v1 · generated 2026-12-20T12:17:41.000Z · src 2026-12-20T12:17:41.552Z -->
 
 *Generated through the Follow Builders skill: https://github.com/yueyueshine/agent-technology-radar*
